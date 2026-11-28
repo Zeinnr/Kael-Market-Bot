@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:54:39.016895Z",
+  "generated_at": "2026-11-28T14:39:55.874103Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -108,19 +108,34 @@
     ],
     "markets": [
       {
-        "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-        "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-        "published": "Sat, 28 Nov 2026 00:00:00 GMT"
+        "title": "What’s the most tax-efficient way to donate to charity?",
+        "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+        "published": "Sat, 28 Nov 2026 14:27:00 GMT"
+      },
+      {
+        "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+        "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+        "published": "Sat, 28 Nov 2026 14:01:00 GMT"
       },
       {
         "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
         "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-        "published": "Fri, 27 Nov 2026 23:30:00 GMT"
+        "published": "Sat, 28 Nov 2026 13:30:00 GMT"
       },
       {
         "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
         "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-        "published": "Fri, 27 Nov 2026 23:15:00 GMT"
+        "published": "Sat, 28 Nov 2026 13:00:00 GMT"
+      },
+      {
+        "title": "These tech stocks may let you play defense without giving up on AI",
+        "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
+        "published": "Sat, 28 Nov 2026 12:30:00 GMT"
+      },
+      {
+        "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+        "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+        "published": "Sat, 28 Nov 2026 00:00:00 GMT"
       },
       {
         "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
@@ -131,24 +146,24 @@
         "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
         "link": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
         "published": "Fri, 27 Nov 2026 19:55:00 GMT"
-      },
-      {
-        "title": "The warnings behind this week’s stock-market rally",
-        "link": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-        "published": "Fri, 27 Nov 2026 18:40:00 GMT"
-      },
-      {
-        "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-        "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-        "published": "Fri, 27 Nov 2026 17:04:00 GMT"
-      },
-      {
-        "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-        "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-        "published": "Fri, 27 Nov 2026 16:00:00 GMT"
       }
     ],
     "crypto": [
+      {
+        "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+        "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+        "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+      },
+      {
+        "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+        "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+        "published": "Sat, 28 Nov 2026 13:02:18 +0000"
+      },
+      {
+        "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+        "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+        "published": "Sat, 28 Nov 2026 09:32:51 +0000"
+      },
       {
         "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
         "link": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
@@ -173,21 +188,6 @@
         "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
         "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
         "published": "Fri, 27 Nov 2026 11:22:42 +0000"
-      },
-      {
-        "title": "Injective asks SEC to allow order books for tokenized stock trading",
-        "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-        "published": "Fri, 27 Nov 2026 11:07:17 +0000"
-      },
-      {
-        "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-        "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-        "published": "Fri, 27 Nov 2026 10:51:27 +0000"
-      },
-      {
-        "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-        "link": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-        "published": "Fri, 27 Nov 2026 10:00:00 +0000"
       }
     ]
   },
@@ -196,7 +196,7 @@
       "NVDA": {
         "name": "NVIDIA Corporation",
         "price": 150.49,
-        "per": 16.16434,
+        "per": 16.04371,
         "pbv": 13.604231,
         "roe": 1.17364,
         "roa": 0.56036,
@@ -211,7 +211,7 @@
       "ORCL": {
         "name": "Oracle Corporation",
         "price": 107.13,
-        "per": 16.791534,
+        "per": 16.281155,
         "pbv": 5.240168,
         "roe": 0.41192,
         "roa": 0.06357,
@@ -361,7 +361,7 @@
       "TSM": {
         "name": "Taiwan Semiconductor Manufactur",
         "price": 353.34,
-        "per": 22.899546,
+        "per": 22.18079,
         "pbv": 67.870125,
         "roe": 0.4186,
         "roa": 0.20581,
@@ -378,7 +378,7 @@
       "BLK": {
         "name": "BlackRock, Inc.",
         "price": 1166.96,
-        "per": 26.570127,
+        "per": 25.995989,
         "pbv": 3.1036665,
         "roe": 0.11607,
         "roa": 0.03847,
@@ -409,7 +409,7 @@
     "etf": {
       "QQQ": {
         "name": "Invesco QQQ Trust",
-        "price": 633.91,
+        "price": 650.45,
         "dividend_yield": 0.0045,
         "ytd_return": 12.803,
         "expense_ratio": null,
@@ -417,7 +417,7 @@
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 716.705,
+        "price": 728.1404,
         "dividend_yield": 0.01,
         "ytd_return": 11.68683,
         "expense_ratio": null,
@@ -425,7 +425,7 @@
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 658.78,
+        "price": 669.31,
         "dividend_yield": 0.0107,
         "ytd_return": 11.73498,
         "expense_ratio": null,
@@ -433,7 +433,7 @@
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 353.31,
+        "price": 359.02,
         "dividend_yield": 0.0106,
         "ytd_return": 11.76882,
         "expense_ratio": null,
@@ -441,7 +441,7 @@
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": 56.0677,
+        "price": 56.6986,
         "dividend_yield": 0.0793,
         "ytd_return": 6.80874,
         "expense_ratio": null,
@@ -449,7 +449,7 @@
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 52.6836,
+        "price": 53.8895,
         "dividend_yield": 0.1196,
         "ytd_return": 8.35251,
         "expense_ratio": null,
@@ -459,7 +459,7 @@
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 82.19389,
+        "price": 81.31849,
         "dividend_yield": 0.0476,
         "ytd_return": -2.92049,
         "expense_ratio": null,
@@ -467,7 +467,7 @@
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 96.49654,
+        "price": 96.18689,
         "dividend_yield": 0.041100003,
         "ytd_return": -0.47632,
         "expense_ratio": null,
@@ -475,7 +475,7 @@
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 71.57,
+        "price": 71.36,
         "dividend_yield": 0.041100003,
         "ytd_return": -0.4284,
         "expense_ratio": null,
@@ -540,7 +540,7 @@
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufactur",
-        "composite_score": 0.346,
+        "composite_score": 0.347,
         "components_used": 9
       },
       {
@@ -570,7 +570,7 @@
       {
         "ticker": "BLK",
         "name": "BlackRock, Inc.",
-        "composite_score": -0.051,
+        "composite_score": -0.05,
         "components_used": 9
       },
       {
@@ -582,7 +582,7 @@
       {
         "ticker": "BAC",
         "name": "Bank of America Corporation",
-        "composite_score": -0.108,
+        "composite_score": -0.109,
         "components_used": 8
       },
       {
@@ -650,6 +650,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChUQxwES6dYKjqpZtHWpr\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChVVu36PobFddMUAJ7WZN\"}"
   }
 }
