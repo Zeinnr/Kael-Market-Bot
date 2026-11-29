@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:10:47.165097Z",
+  "generated_at": "2026-11-29T14:40:27.034979Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -108,6 +108,31 @@
     ],
     "markets": [
       {
+        "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+        "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+        "published": "Sun, 29 Nov 2026 14:37:00 GMT"
+      },
+      {
+        "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+        "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+        "published": "Sun, 29 Nov 2026 14:00:00 GMT"
+      },
+      {
+        "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
+        "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
+        "published": "Sun, 29 Nov 2026 13:34:00 GMT"
+      },
+      {
+        "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
+        "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+        "published": "Sun, 29 Nov 2026 12:36:00 GMT"
+      },
+      {
+        "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+        "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+        "published": "Sun, 29 Nov 2026 12:26:00 GMT"
+      },
+      {
         "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
         "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
         "published": "Sat, 28 Nov 2026 22:30:00 GMT"
@@ -121,34 +146,14 @@
         "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
         "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
         "published": "Sat, 28 Nov 2026 18:15:00 GMT"
-      },
-      {
-        "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-        "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-        "published": "Sat, 28 Nov 2026 18:03:00 GMT"
-      },
-      {
-        "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-        "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-        "published": "Sat, 28 Nov 2026 16:00:00 GMT"
-      },
-      {
-        "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-        "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-        "published": "Sat, 28 Nov 2026 15:30:00 GMT"
-      },
-      {
-        "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-        "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-        "published": "Sat, 28 Nov 2026 15:00:00 GMT"
-      },
-      {
-        "title": "What’s the most tax-efficient way to donate to charity?",
-        "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-        "published": "Sat, 28 Nov 2026 14:27:00 GMT"
       }
     ],
     "crypto": [
+      {
+        "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+        "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+        "published": "Sun, 29 Nov 2026 12:43:57 +0000"
+      },
       {
         "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
         "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
@@ -183,11 +188,6 @@
         "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
         "link": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
         "published": "Fri, 27 Nov 2026 12:16:07 +0000"
-      },
-      {
-        "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-        "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-        "published": "Fri, 27 Nov 2026 11:45:47 +0000"
       }
     ]
   },
