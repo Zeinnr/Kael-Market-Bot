@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:46:50.125345Z",
+  "generated_at": "2026-12-03T19:11:21.471746Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -66,6 +66,21 @@
     ],
     "ai_tech": [
       {
+        "title": "Rethinking governance for AI at scale",
+        "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+      },
+      {
+        "title": "Building for two complementary modes of AI work",
+        "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+      },
+      {
+        "title": "The Download: A renewables power couple and encryption alarm bells",
+        "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+        "published": "Thu, 03 Dec 2026 13:10:00 +0000"
+      },
+      {
         "title": "How renewables can work together for cheaper power",
         "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
         "published": "Wed, 02 Dec 2026 17:01:00 +0000"
@@ -89,105 +104,90 @@
         "title": "The Download: AI’s impacts on cryptography and medicine",
         "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
         "published": "Tue, 01 Dec 2026 13:10:00 +0000"
-      },
-      {
-        "title": "Securing the enterprise with AI detection and response",
-        "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-        "published": "Tue, 01 Dec 2026 13:00:00 +0000"
-      },
-      {
-        "title": "Raising the stakes for enterprise networks with AI modernization",
-        "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-        "published": "Tue, 01 Dec 2026 12:00:00 +0000"
-      },
-      {
-        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-        "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-        "published": "Tue, 01 Dec 2026 10:25:16 +0000"
       }
     ],
     "markets": [
       {
-        "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
-        "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
-        "published": "Thu, 03 Dec 2026 05:01:00 GMT"
+        "title": "How to invest your retirement account like Warren Buffett",
+        "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+        "published": "Thu, 03 Dec 2026 18:54:00 GMT"
       },
       {
-        "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
-        "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-        "published": "Thu, 03 Dec 2026 04:36:00 GMT"
+        "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+        "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+        "published": "Thu, 03 Dec 2026 18:01:00 GMT"
       },
       {
-        "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-        "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-        "published": "Thu, 03 Dec 2026 03:45:00 GMT"
+        "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
+        "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+        "published": "Thu, 03 Dec 2026 17:55:00 GMT"
       },
       {
-        "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-        "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-        "published": "Thu, 03 Dec 2026 03:30:00 GMT"
+        "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+        "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
+        "published": "Thu, 03 Dec 2026 17:52:00 GMT"
       },
       {
-        "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-        "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-        "published": "Thu, 03 Dec 2026 01:06:00 GMT"
+        "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
+        "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+        "published": "Thu, 03 Dec 2026 17:48:00 GMT"
       },
       {
-        "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-        "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-        "published": "Thu, 03 Dec 2026 01:05:00 GMT"
+        "title": "What it’s like to study abroad — 40 years after graduating from college",
+        "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+        "published": "Thu, 03 Dec 2026 17:43:00 GMT"
       },
       {
         "title": "What Warren Buffett can teach families about estate planning",
         "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-        "published": "Thu, 03 Dec 2026 00:24:00 GMT"
+        "published": "Thu, 03 Dec 2026 17:43:00 GMT"
       },
       {
-        "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-        "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-        "published": "Wed, 02 Dec 2026 23:03:00 GMT"
+        "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+        "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+        "published": "Thu, 03 Dec 2026 17:36:00 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
-        "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-        "published": "Thu, 03 Dec 2026 05:45:09 +0000"
+        "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+        "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+        "published": "Thu, 03 Dec 2026 18:27:37 +0000"
       },
       {
-        "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-        "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-        "published": "Thu, 03 Dec 2026 05:14:43 +0000"
+        "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+        "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+        "published": "Thu, 03 Dec 2026 17:03:38 +0000"
       },
       {
-        "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-        "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-        "published": "Thu, 03 Dec 2026 04:32:15 +0000"
+        "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+        "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+        "published": "Thu, 03 Dec 2026 16:00:00 +0000"
       },
       {
-        "title": "Cash is getting tight again and the Dollar Index is rallying",
-        "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
-        "published": "Thu, 03 Dec 2026 03:30:30 +0000"
+        "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+        "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+        "published": "Thu, 03 Dec 2026 15:26:36 +0000"
       },
       {
-        "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-        "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-        "published": "Wed, 02 Dec 2026 19:48:01 +0000"
+        "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+        "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+        "published": "Thu, 03 Dec 2026 14:32:11 +0000"
       },
       {
-        "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-        "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-        "published": "Wed, 02 Dec 2026 19:41:58 +0000"
+        "title": "Sequoia backs new crypto trading tech platform Twilight",
+        "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+        "published": "Thu, 03 Dec 2026 14:00:00 +0000"
       },
       {
-        "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-        "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-        "published": "Wed, 02 Dec 2026 16:54:36 +0000"
+        "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+        "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+        "published": "Thu, 03 Dec 2026 13:45:02 +0000"
       },
       {
-        "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-        "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-        "published": "Wed, 02 Dec 2026 16:00:00 +0000"
+        "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+        "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+        "published": "Thu, 03 Dec 2026 12:38:49 +0000"
       }
     ]
   },
@@ -195,9 +195,9 @@
     "big_tech": {
       "NVDA": {
         "name": "NVIDIA Corporation",
-        "price": 151.72,
-        "per": 16.384449,
-        "pbv": 13.715422,
+        "price": 149.8401,
+        "per": 16.094532,
+        "pbv": 13.54548,
         "roe": 1.17364,
         "roa": 0.56036,
         "der": 14.306,
@@ -205,14 +205,14 @@
         "fcf": 99241377792,
         "revenue_growth": 1.032,
         "earnings_growth": 1.077,
-        "dividend_yield": 0.00659,
+        "dividend_yield": 0.00667,
         "valuation_flag": "fair relatif ke peer group"
       },
       "ORCL": {
         "name": "Oracle Corporation",
-        "price": 107.19,
-        "per": 17.31664,
-        "pbv": 5.243103,
+        "price": 108.99,
+        "per": 17.08307,
+        "pbv": 5.331148,
         "roe": 0.41192,
         "roa": 0.06357,
         "der": 251.716,
@@ -220,14 +220,14 @@
         "fcf": -45853626368,
         "revenue_growth": 0.296,
         "earnings_growth": 0.545,
-        "dividend_yield": 0.01866,
+        "dividend_yield": 0.01835,
         "valuation_flag": "fair relatif ke peer group"
       },
       "AAPL": {
         "name": "Apple Inc.",
-        "price": 350.95,
-        "per": 39.432587,
-        "pbv": 45.501106,
+        "price": 346.0,
+        "per": 38.530067,
+        "pbv": 44.85933,
         "roe": 1.42257,
         "roa": 0.25868,
         "der": 84.286,
@@ -235,14 +235,14 @@
         "fcf": 105658376192,
         "revenue_growth": 0.117,
         "earnings_growth": 0.141,
-        "dividend_yield": 0.00308,
+        "dividend_yield": 0.00312,
         "valuation_flag": "fair relatif ke peer group"
       },
       "TSLA": {
         "name": "Tesla, Inc.",
-        "price": 424.59,
-        "per": 466.5824,
-        "pbv": 18.79715,
+        "price": 425.71,
+        "per": 467.85712,
+        "pbv": 18.848505,
         "roe": 0.03844,
         "roa": 0.01512,
         "der": 18.295,
@@ -255,9 +255,9 @@
       },
       "AMZN": {
         "name": "Amazon.com, Inc.",
-        "price": 262.47,
-        "per": 21.218271,
-        "pbv": 4.6244516,
+        "price": 258.8628,
+        "per": 20.92666,
+        "pbv": 4.5608964,
         "roe": 0.27416,
         "roa": 0.06618,
         "der": 49.681,
@@ -270,9 +270,9 @@
       },
       "MSFT": {
         "name": "Microsoft Corporation",
-        "price": 476.54,
-        "per": 24.871609,
-        "pbv": 7.5222173,
+        "price": 467.84,
+        "per": 24.417536,
+        "pbv": 7.384887,
         "roe": 0.34221,
         "roa": 0.14408,
         "der": 28.465,
@@ -280,14 +280,14 @@
         "fcf": 2994125056,
         "revenue_growth": 0.188,
         "earnings_growth": 0.323,
-        "dividend_yield": 0.00823,
+        "dividend_yield": 0.00838,
         "valuation_flag": "fair relatif ke peer group"
       },
       "GOOG": {
         "name": "Alphabet Inc.",
-        "price": 288.49,
-        "per": 15.064752,
-        "pbv": 5.3776608,
+        "price": 287.39,
+        "per": 14.929352,
+        "pbv": 5.3571563,
         "roe": 0.44286,
         "roa": 0.12743,
         "der": 22.187,
@@ -295,14 +295,14 @@
         "fcf": -1162499968,
         "revenue_growth": 0.247,
         "earnings_growth": -0.253,
-        "dividend_yield": 0.00305,
+        "dividend_yield": 0.00306,
         "valuation_flag": "fair relatif ke peer group"
       },
       "META": {
         "name": "Meta Platforms, Inc.",
-        "price": 646.3,
-        "per": 21.322996,
-        "pbv": 6.064729,
+        "price": 629.445,
+        "per": 21.475435,
+        "pbv": 5.9065657,
         "roe": 0.32264,
         "roa": 0.14577,
         "der": 42.161,
@@ -310,14 +310,14 @@
         "fcf": 16848499712,
         "revenue_growth": 0.261,
         "earnings_growth": 2.648,
-        "dividend_yield": 0.00325,
+        "dividend_yield": 0.00334,
         "valuation_flag": "fair relatif ke peer group"
       },
       "PLTR": {
         "name": "Palantir Technologies Inc.",
-        "price": 183.84,
-        "per": 123.382545,
-        "pbv": 39.44218,
+        "price": 183.03,
+        "per": 120.414474,
+        "pbv": 39.2684,
         "roe": 0.40907001,
         "roa": 0.19313999,
         "der": 1.986,
@@ -330,9 +330,9 @@
       },
       "INTC": {
         "name": "Intel Corporation",
-        "price": 60.5,
+        "price": 61.955,
         "per": null,
-        "pbv": 2.7956192,
+        "pbv": 2.8628528,
         "roe": -0.0962,
         "roa": 0.01783,
         "der": 38.108,
@@ -345,9 +345,9 @@
       },
       "ASML": {
         "name": "ASML Holding N.V. - New York Re",
-        "price": 1311.45,
-        "per": 31.715841,
-        "pbv": 1126.0752,
+        "price": 1362.21,
+        "per": 33.518948,
+        "pbv": 1169.6602,
         "roe": 0.65636003,
         "roa": 0.18277,
         "der": 8.897,
@@ -355,14 +355,14 @@
         "fcf": 10374124544,
         "revenue_growth": 0.552,
         "earnings_growth": 1.359,
-        "dividend_yield": 0.0071,
+        "dividend_yield": 0.00683,
         "valuation_flag": "fair relatif ke peer group"
       },
       "TSM": {
         "name": "Taiwan Semiconductor Manufactur",
-        "price": 370.61,
-        "per": 23.68115,
-        "pbv": 71.18738,
+        "price": 375.47,
+        "per": 24.333765,
+        "pbv": 72.120895,
         "roe": 0.4186,
         "roa": 0.20581,
         "der": 15.188,
@@ -370,16 +370,16 @@
         "fcf": 1042594725888,
         "revenue_growth": 0.509,
         "earnings_growth": 0.687,
-        "dividend_yield": 0.01017,
+        "dividend_yield": 0.01004,
         "valuation_flag": "fair relatif ke peer group"
       }
     },
     "financials": {
       "BLK": {
         "name": "BlackRock, Inc.",
-        "price": 1167.61,
-        "per": 26.500452,
-        "pbv": 3.1053953,
+        "price": 1154.4,
+        "per": 26.284155,
+        "pbv": 3.070262,
         "roe": 0.11607,
         "roa": 0.03847,
         "der": 22.11,
@@ -387,14 +387,14 @@
         "fcf": 8455499776,
         "revenue_growth": 0.191,
         "earnings_growth": 0.254,
-        "dividend_yield": 0.01963,
+        "dividend_yield": 0.01985,
         "valuation_flag": "data tidak cukup"
       },
       "BAC": {
         "name": "Bank of America Corporation",
-        "price": 48.5,
-        "per": 11.602871,
-        "pbv": 1.2355114,
+        "price": 47.805,
+        "per": 11.436604,
+        "pbv": 1.2178066,
         "roe": 0.1073,
         "roa": 0.00944,
         "der": null,
@@ -402,14 +402,14 @@
         "fcf": null,
         "revenue_growth": 0.034,
         "earnings_growth": -0.125,
-        "dividend_yield": 0.02639,
+        "dividend_yield": 0.02678,
         "valuation_flag": "data tidak cukup"
       }
     },
     "etf": {
       "QQQ": {
         "name": "Invesco QQQ Trust",
-        "price": 669.85,
+        "price": 666.13,
         "dividend_yield": 0.0045,
         "ytd_return": 12.803,
         "expense_ratio": null,
@@ -417,7 +417,7 @@
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 738.8604,
+        "price": 738.66797,
         "dividend_yield": 0.01,
         "ytd_return": 11.68683,
         "expense_ratio": null,
@@ -425,7 +425,7 @@
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 679.19,
+        "price": 679.01,
         "dividend_yield": 0.0107,
         "ytd_return": 11.73498,
         "expense_ratio": null,
@@ -433,7 +433,7 @@
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 364.3,
+        "price": 364.43,
         "dividend_yield": 0.0106,
         "ytd_return": 11.76882,
         "expense_ratio": null,
@@ -441,7 +441,7 @@
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": 56.7845,
+        "price": 57.0608,
         "dividend_yield": 0.0793,
         "ytd_return": 6.80874,
         "expense_ratio": null,
@@ -449,7 +449,7 @@
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 54.7,
+        "price": 54.5143,
         "dividend_yield": 0.1196,
         "ytd_return": 8.35251,
         "expense_ratio": null,
@@ -459,7 +459,7 @@
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 79.86237,
+        "price": 79.76001,
         "dividend_yield": 0.0476,
         "ytd_return": -2.92049,
         "expense_ratio": null,
@@ -467,7 +467,7 @@
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 95.22471,
+        "price": 95.16793,
         "dividend_yield": 0.041100003,
         "ytd_return": -0.47632,
         "expense_ratio": null,
@@ -475,7 +475,7 @@
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 70.64,
+        "price": 70.6,
         "dividend_yield": 0.041100003,
         "ytd_return": -0.4284,
         "expense_ratio": null,
@@ -521,74 +521,74 @@
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "per": 466.5824
+        "per": 467.85712
       }
     ],
     "equity_ranking": [
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
-        "composite_score": 1.112,
+        "composite_score": 1.113,
         "components_used": 9
       },
       {
         "ticker": "PLTR",
         "name": "Palantir Technologies Inc.",
-        "composite_score": 0.6,
+        "composite_score": 0.604,
         "components_used": 8
       },
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufactur",
-        "composite_score": 0.337,
+        "composite_score": 0.334,
         "components_used": 9
       },
       {
         "ticker": "META",
         "name": "Meta Platforms, Inc.",
-        "composite_score": 0.208,
+        "composite_score": 0.209,
         "components_used": 9
       },
       {
         "ticker": "AAPL",
         "name": "Apple Inc.",
-        "composite_score": 0.086,
+        "composite_score": 0.088,
         "components_used": 9
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft Corporation",
-        "composite_score": 0.02,
+        "composite_score": 0.022,
         "components_used": 9
       },
       {
         "ticker": "GOOG",
         "name": "Alphabet Inc.",
-        "composite_score": -0.027,
+        "composite_score": -0.026,
         "components_used": 9
       },
       {
         "ticker": "BLK",
         "name": "BlackRock, Inc.",
-        "composite_score": -0.051,
+        "composite_score": -0.05,
         "components_used": 9
       },
       {
         "ticker": "ASML",
         "name": "ASML Holding N.V. - New York Re",
-        "composite_score": -0.052,
+        "composite_score": -0.058,
         "components_used": 9
       },
       {
         "ticker": "BAC",
         "name": "Bank of America Corporation",
-        "composite_score": -0.106,
+        "composite_score": -0.103,
         "components_used": 8
       },
       {
         "ticker": "ORCL",
         "name": "Oracle Corporation",
-        "composite_score": -0.273,
+        "composite_score": -0.279,
         "components_used": 9
       },
       {
@@ -606,7 +606,7 @@
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "composite_score": -1.02,
+        "composite_score": -1.021,
         "components_used": 8
       }
     ],
@@ -650,6 +650,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CheGHojGj2q6qdrkFsSAB\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChfKe6LZcWr4hWAd3UiUM\"}"
   }
 }
