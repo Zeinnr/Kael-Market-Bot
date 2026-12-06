@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:39:48.220542Z",
+  "generated_at": "2026-12-06T14:48:11.314555Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -108,9 +108,24 @@
     ],
     "markets": [
       {
+        "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+        "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+        "published": "Sun, 06 Dec 2026 14:00:00 GMT"
+      },
+      {
+        "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+        "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+        "published": "Sun, 06 Dec 2026 13:00:00 GMT"
+      },
+      {
         "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
         "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-        "published": "Sat, 05 Dec 2026 22:00:00 GMT"
+        "published": "Sun, 06 Dec 2026 12:30:00 GMT"
+      },
+      {
+        "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+        "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+        "published": "Sun, 06 Dec 2026 12:00:00 GMT"
       },
       {
         "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -131,21 +146,6 @@
         "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
         "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
         "published": "Sat, 05 Dec 2026 16:30:00 GMT"
-      },
-      {
-        "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-        "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-        "published": "Sat, 05 Dec 2026 16:16:00 GMT"
-      },
-      {
-        "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-        "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-        "published": "Sat, 05 Dec 2026 16:01:00 GMT"
-      },
-      {
-        "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-        "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-        "published": "Sat, 05 Dec 2026 13:31:00 GMT"
       }
     ],
     "crypto": [
@@ -613,6 +613,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChjTjE1Fz73zCWCNHamd8\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chkezt89sLLqf53vs7D3M\"}"
   }
 }
