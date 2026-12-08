@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:43:49.329251Z",
+  "generated_at": "2026-12-08T05:55:49.789177Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -45,10 +45,10 @@
     },
     "DGS10": {
       "label": "US 10-Year Treasury Yield",
-      "date": "2026-12-03",
-      "value": 5.08,
-      "previous_value": 5.07,
-      "change_pct": 0.2
+      "date": "2026-12-04",
+      "value": 5.01,
+      "previous_value": 5.08,
+      "change_pct": -1.38
     },
     "GDP": {
       "label": "GDP (Kuartalan)",
@@ -65,6 +65,11 @@
       }
     ],
     "ai_tech": [
+      {
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+        "published": "Mon, 07 Dec 2026 18:28:21 +0000"
+      },
       {
         "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
         "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
@@ -99,53 +104,11 @@
         "title": "Building for two complementary modes of AI work",
         "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
         "published": "Thu, 03 Dec 2026 14:00:00 +0000"
-      },
-      {
-        "title": "The Download: A renewables power couple and encryption alarm bells",
-        "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-        "published": "Thu, 03 Dec 2026 13:10:00 +0000"
       }
     ],
     "markets": [
       {
-        "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-        "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 17:34:00 GMT"
-      },
-      {
-        "title": "My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-        "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 17:30:00 GMT"
-      },
-      {
-        "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-        "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 17:00:00 GMT"
-      },
-      {
-        "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-        "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 16:15:00 GMT"
-      },
-      {
-        "title": "Will the U.S. government shut down this week? Here are the odds.",
-        "link": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 16:14:00 GMT"
-      },
-      {
-        "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-        "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 16:00:00 GMT"
-      },
-      {
-        "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
-        "link": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 15:51:00 GMT"
-      },
-      {
-        "title": "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
-        "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-        "published": "Mon, 07 Dec 2026 15:44:00 GMT"
+        "error": "HTTP Error 400: Bad Request"
       }
     ],
     "crypto": [
@@ -158,9 +121,9 @@
     "big_tech": {
       "NVDA": {
         "name": "NVIDIA Corporation",
-        "price": 130.03,
-        "per": 13.9667015,
-        "pbv": 11.754655,
+        "price": 130.87,
+        "per": 14.905467,
+        "pbv": 11.83059,
         "roe": 1.17364,
         "roa": 0.56036,
         "der": 14.306,
@@ -168,14 +131,14 @@
         "fcf": 99241377792,
         "revenue_growth": 1.032,
         "earnings_growth": 1.077,
-        "dividend_yield": 0.00769,
+        "dividend_yield": 0.00764,
         "valuation_flag": "fair relatif ke peer group"
       },
       "ORCL": {
         "name": "Oracle Corporation",
-        "price": 93.105,
-        "per": 14.593261,
-        "pbv": 4.554148,
+        "price": 94.8,
+        "per": 15.290323,
+        "pbv": 4.6370573,
         "roe": 0.41192,
         "roa": 0.06357,
         "der": 251.716,
@@ -183,14 +146,14 @@
         "fcf": -45853626368,
         "revenue_growth": 0.296,
         "earnings_growth": 0.545,
-        "dividend_yield": 0.02148,
+        "dividend_yield": 0.0211,
         "valuation_flag": "fair relatif ke peer group"
       },
       "AAPL": {
         "name": "Apple Inc.",
-        "price": 346.48,
-        "per": 38.585747,
-        "pbv": 44.924156,
+        "price": 349.46,
+        "per": 38.915367,
+        "pbv": 45.307922,
         "roe": 1.42257,
         "roa": 0.25868,
         "der": 84.286,
@@ -198,14 +161,14 @@
         "fcf": 105658376192,
         "revenue_growth": 0.117,
         "earnings_growth": 0.141,
-        "dividend_yield": 0.00312,
+        "dividend_yield": 0.00309,
         "valuation_flag": "fair relatif ke peer group"
       },
       "TSLA": {
         "name": "Tesla, Inc.",
-        "price": 366.39,
-        "per": 402.62637,
-        "pbv": 16.22056,
+        "price": 368.12,
+        "per": 404.52747,
+        "pbv": 16.29715,
         "roe": 0.03844,
         "roa": 0.01512,
         "der": 18.295,
@@ -218,9 +181,9 @@
       },
       "AMZN": {
         "name": "Amazon.com, Inc.",
-        "price": 255.23,
-        "per": 20.632982,
-        "pbv": 4.49689,
+        "price": 255.26,
+        "per": 20.635408,
+        "pbv": 4.497419,
         "roe": 0.27416,
         "roa": 0.06618,
         "der": 49.681,
@@ -233,9 +196,9 @@
       },
       "MSFT": {
         "name": "Microsoft Corporation",
-        "price": 451.3,
-        "per": 23.55428,
-        "pbv": 7.1238017,
+        "price": 458.57,
+        "per": 23.933716,
+        "pbv": 7.2385597,
         "roe": 0.34221,
         "roa": 0.14408,
         "der": 28.465,
@@ -243,14 +206,14 @@
         "fcf": 2994125056,
         "revenue_growth": 0.188,
         "earnings_growth": 0.323,
-        "dividend_yield": 0.00869,
+        "dividend_yield": 0.00855,
         "valuation_flag": "fair relatif ke peer group"
       },
       "GOOG": {
         "name": "Alphabet Inc.",
-        "price": 285.365,
-        "per": 14.9015665,
-        "pbv": 5.3194084,
+        "price": 283.98,
+        "per": 14.752209,
+        "pbv": 5.2935915,
         "roe": 0.44286,
         "roa": 0.12743,
         "der": 22.187,
@@ -258,14 +221,14 @@
         "fcf": -1162499968,
         "revenue_growth": 0.247,
         "earnings_growth": -0.262,
-        "dividend_yield": 0.00308,
+        "dividend_yield": 0.0031,
         "valuation_flag": "fair relatif ke peer group"
       },
       "META": {
         "name": "Meta Platforms, Inc.",
-        "price": 653.65,
-        "per": 21.56549,
-        "pbv": 6.1337,
+        "price": 650.6,
+        "per": 22.197203,
+        "pbv": 6.105079,
         "roe": 0.32264,
         "roa": 0.14577,
         "der": 42.161,
@@ -273,14 +236,14 @@
         "fcf": 16848499712,
         "revenue_growth": 0.261,
         "earnings_growth": 2.648,
-        "dividend_yield": 0.00321,
+        "dividend_yield": 0.00323,
         "valuation_flag": "fair relatif ke peer group"
       },
       "PLTR": {
         "name": "Palantir Technologies Inc.",
-        "price": 176.6425,
-        "per": 118.55202,
-        "pbv": 37.897987,
+        "price": 177.56,
+        "per": 116.81579,
+        "pbv": 38.09483,
         "roe": 0.40907001,
         "roa": 0.19313999,
         "der": 1.986,
@@ -293,9 +256,9 @@
       },
       "INTC": {
         "name": "Intel Corporation",
-        "price": 54.673954,
+        "price": 55.64,
         "per": null,
-        "pbv": 2.526406,
+        "pbv": 2.5710456,
         "roe": -0.0962,
         "roa": 0.01783,
         "der": 38.108,
@@ -308,9 +271,9 @@
       },
       "ASML": {
         "name": "ASML Holding N.V. - New York Re",
-        "price": 1321.6589,
-        "per": 32.521137,
-        "pbv": 1134.8411,
+        "price": 1333.57,
+        "per": 32.81422,
+        "pbv": 1145.0685,
         "roe": 0.65636003,
         "roa": 0.18277,
         "der": 8.897,
@@ -318,14 +281,14 @@
         "fcf": 10374124544,
         "revenue_growth": 0.552,
         "earnings_growth": 1.359,
-        "dividend_yield": 0.00704,
+        "dividend_yield": 0.00698,
         "valuation_flag": "fair relatif ke peer group"
       },
       "TSM": {
         "name": "Taiwan Semiconductor Manufactur",
-        "price": 341.52,
-        "per": 22.130266,
-        "pbv": 65.59012,
+        "price": 340.8,
+        "per": 22.086843,
+        "pbv": 65.46142,
         "roe": 0.4186,
         "roa": 0.20581,
         "der": 15.188,
@@ -333,16 +296,16 @@
         "fcf": 1042594725888,
         "revenue_growth": 0.509,
         "earnings_growth": 0.687,
-        "dividend_yield": 0.01104,
+        "dividend_yield": 0.01106,
         "valuation_flag": "fair relatif ke peer group"
       }
     },
     "financials": {
       "BLK": {
         "name": "BlackRock, Inc.",
-        "price": 1128.64,
-        "per": 25.697634,
-        "pbv": 3.0017502,
+        "price": 1134.03,
+        "per": 26.063665,
+        "pbv": 3.0160856,
         "roe": 0.11607,
         "roa": 0.03847,
         "der": 22.11,
@@ -350,14 +313,14 @@
         "fcf": 8455499776,
         "revenue_growth": 0.191,
         "earnings_growth": 0.254,
-        "dividend_yield": 0.02031,
+        "dividend_yield": 0.02021,
         "valuation_flag": "data tidak cukup"
       },
       "BAC": {
         "name": "Bank of America Corporation",
-        "price": 46.615,
-        "per": 11.1252985,
-        "pbv": 1.187492,
+        "price": 46.54,
+        "per": 11.107399,
+        "pbv": 1.1855814,
         "roe": 0.1073,
         "roa": 0.00944,
         "der": null,
@@ -365,7 +328,7 @@
         "fcf": null,
         "revenue_growth": 0.034,
         "earnings_growth": -0.125,
-        "dividend_yield": 0.02746,
+        "dividend_yield": 0.0275,
         "valuation_flag": "data tidak cukup"
       }
     },
