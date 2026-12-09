@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:06:51.257838Z",
+  "generated_at": "2026-12-09T19:32:21.426841Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -66,6 +66,21 @@
     ],
     "ai_tech": [
       {
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "published": "Wed, 09 Dec 2026 14:54:05 +0000"
+      },
+      {
+        "title": "Fraud prevention as a catalyst for growth",
+        "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "published": "Wed, 09 Dec 2026 14:22:13 +0000"
+      },
+      {
+        "title": "The Download: AI maps the world, and reverse game theory",
+        "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+        "published": "Wed, 09 Dec 2026 13:10:00 +0000"
+      },
+      {
         "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
         "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
         "published": "Tue, 08 Dec 2026 17:00:00 +0000"
@@ -89,63 +104,48 @@
         "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
         "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
         "published": "Mon, 07 Dec 2026 18:28:21 +0000"
-      },
-      {
-        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-        "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-        "published": "Mon, 07 Dec 2026 13:10:00 +0000"
-      },
-      {
-        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-        "published": "Mon, 07 Dec 2026 11:21:08 +0000"
-      },
-      {
-        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-        "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-        "published": "Fri, 04 Dec 2026 13:10:00 +0000"
       }
     ],
     "markets": [
       {
-        "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-        "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-        "published": "Wed, 09 Dec 2026 02:30:00 GMT"
+        "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+        "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 18:46:00 GMT"
       },
       {
-        "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-        "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-        "published": "Wed, 09 Dec 2026 02:15:00 GMT"
+        "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+        "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 18:30:00 GMT"
       },
       {
-        "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-        "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-        "published": "Wed, 09 Dec 2026 01:03:00 GMT"
+        "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+        "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 18:21:00 GMT"
       },
       {
-        "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-        "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-        "published": "Wed, 09 Dec 2026 00:31:00 GMT"
+        "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
+        "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 17:59:00 GMT"
       },
       {
-        "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-        "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
-        "published": "Tue, 08 Dec 2026 23:15:00 GMT"
+        "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+        "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 17:47:00 GMT"
       },
       {
-        "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-        "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-        "published": "Tue, 08 Dec 2026 22:26:00 GMT"
+        "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
+        "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 17:24:00 GMT"
       },
       {
-        "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-        "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-        "published": "Tue, 08 Dec 2026 22:24:00 GMT"
+        "title": "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
+        "link": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 17:23:00 GMT"
       },
       {
-        "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-        "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-        "published": "Tue, 08 Dec 2026 22:20:00 GMT"
+        "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
+        "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 16:58:00 GMT"
       }
     ],
     "crypto": [
@@ -157,292 +157,292 @@
   "stocks": {
     "big_tech": {
       "NVDA": {
-        "name": "NVIDIA",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "name": "NVIDIA Corporation",
+        "price": 130.66,
+        "per": 14.140694,
+        "pbv": 11.811607,
+        "roe": 1.17364,
+        "roa": 0.56036,
+        "der": 14.306,
+        "npm": 0.62535,
+        "fcf": 99241377792,
+        "revenue_growth": 1.032,
+        "earnings_growth": 1.077,
+        "dividend_yield": 0.00765,
+        "valuation_flag": "fair relatif ke peer group"
       },
       "ORCL": {
-        "name": "Oracle",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "name": "Oracle Corporation",
+        "price": 97.7791,
+        "per": 14.9509325,
+        "pbv": 4.7827773,
+        "roe": 0.41192,
+        "roa": 0.06357,
+        "der": 251.716,
+        "npm": 0.2636,
+        "fcf": -45853626368,
+        "revenue_growth": 0.296,
+        "earnings_growth": 0.545,
+        "dividend_yield": 0.02045,
+        "valuation_flag": "fair relatif ke peer group"
       },
       "AAPL": {
-        "name": "Apple",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "name": "Apple Inc.",
+        "price": 348.76,
+        "per": 38.321426,
+        "pbv": 45.21263,
+        "roe": 1.42257,
+        "roa": 0.25868,
+        "der": 84.286,
+        "npm": 0.27604,
+        "fcf": 105658376192,
+        "revenue_growth": 0.117,
+        "earnings_growth": 0.141,
+        "dividend_yield": 0.0031,
+        "valuation_flag": "fair relatif ke peer group"
       },
       "TSLA": {
-        "name": "Tesla",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
+        "name": "Tesla, Inc.",
+        "price": 352.185,
+        "per": 391.31668,
+        "pbv": 15.591686,
+        "roe": 0.03844,
+        "roa": 0.01512,
+        "der": 18.295,
+        "npm": 0.031070001,
+        "fcf": 5210999808,
+        "revenue_growth": -0.002,
+        "earnings_growth": -0.436,
         "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "valuation_flag": "overvalued relatif ke peer group"
       },
       "AMZN": {
-        "name": "Amazon",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
+        "name": "Amazon.com, Inc.",
+        "price": 255.26,
+        "per": 20.307081,
+        "pbv": 4.497419,
+        "roe": 0.27416,
+        "roa": 0.06618,
+        "der": 49.681,
+        "npm": 0.16900998,
+        "fcf": -34731749376,
+        "revenue_growth": 0.121,
+        "earnings_growth": -0.031,
         "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "valuation_flag": "fair relatif ke peer group"
       },
       "MSFT": {
-        "name": "Microsoft",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "name": "Microsoft Corporation",
+        "price": 454.5131,
+        "per": 23.721977,
+        "pbv": 7.174521,
+        "roe": 0.34221,
+        "roa": 0.14408,
+        "der": 28.465,
+        "npm": 0.41169998,
+        "fcf": 2994125056,
+        "revenue_growth": 0.188,
+        "earnings_growth": 0.323,
+        "dividend_yield": 0.00862,
+        "valuation_flag": "fair relatif ke peer group"
       },
       "GOOG": {
-        "name": "Alphabet",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "name": "Alphabet Inc.",
+        "price": 275.96,
+        "per": 14.608788,
+        "pbv": 5.1440926,
+        "roe": 0.44286,
+        "roa": 0.12743,
+        "der": 22.187,
+        "npm": 0.50031,
+        "fcf": -1162499968,
+        "revenue_growth": 0.247,
+        "earnings_growth": -0.262,
+        "dividend_yield": 0.00319,
+        "valuation_flag": "fair relatif ke peer group"
       },
       "META": {
-        "name": "Meta Platforms",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "name": "Meta Platforms, Inc.",
+        "price": 644.22,
+        "per": 21.647177,
+        "pbv": 6.045211,
+        "roe": 0.32264,
+        "roa": 0.14577,
+        "der": 42.161,
+        "npm": 0.31145,
+        "fcf": 16848499712,
+        "revenue_growth": 0.261,
+        "earnings_growth": 2.648,
+        "dividend_yield": 0.00326,
+        "valuation_flag": "fair relatif ke peer group"
       },
       "PLTR": {
-        "name": "Palantir",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
+        "name": "Palantir Technologies Inc.",
+        "price": 187.74,
+        "per": 123.51316,
+        "pbv": 40.27891,
+        "roe": 0.40907001,
+        "roa": 0.19313999,
+        "der": 1.986,
+        "npm": 0.50343,
+        "fcf": 2652487680,
+        "revenue_growth": 0.959,
+        "earnings_growth": 1.444,
         "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "valuation_flag": "overvalued relatif ke peer group"
       },
       "INTC": {
-        "name": "Intel",
-        "price": null,
+        "name": "Intel Corporation",
+        "price": 55.63,
         "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
+        "pbv": 2.5705836,
+        "roe": -0.0962,
+        "roa": 0.01783,
+        "der": 38.108,
+        "npm": -0.20089,
+        "fcf": 806499968,
+        "revenue_growth": 0.209,
+        "earnings_growth": -0.327,
         "dividend_yield": null,
         "valuation_flag": "data tidak cukup"
       },
       "ASML": {
-        "name": "ASML Holding",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "name": "ASML Holding N.V. - New York Re",
+        "price": 1289.065,
+        "per": 31.813053,
+        "pbv": 1106.8542,
+        "roe": 0.65636003,
+        "roa": 0.18277,
+        "der": 8.897,
+        "npm": 0.34135,
+        "fcf": 10374124544,
+        "revenue_growth": 0.552,
+        "earnings_growth": 1.359,
+        "dividend_yield": 0.00722,
+        "valuation_flag": "fair relatif ke peer group"
       },
       "TSM": {
-        "name": "Taiwan Semiconductor",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
-        "valuation_flag": "data tidak cukup"
+        "name": "Taiwan Semiconductor Manufactur",
+        "price": 334.305,
+        "per": 21.86429,
+        "pbv": 64.21385,
+        "roe": 0.4186,
+        "roa": 0.20581,
+        "der": 15.188,
+        "npm": 0.51116,
+        "fcf": 1042594725888,
+        "revenue_growth": 0.509,
+        "earnings_growth": 0.687,
+        "dividend_yield": 0.01128,
+        "valuation_flag": "fair relatif ke peer group"
       }
     },
     "financials": {
       "BLK": {
-        "name": "BlackRock",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
-        "der": null,
-        "npm": null,
-        "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
+        "name": "BlackRock, Inc.",
+        "price": 1130.695,
+        "per": 25.720995,
+        "pbv": 3.0072155,
+        "roe": 0.11607,
+        "roa": 0.03847,
+        "der": 22.11,
+        "npm": 0.24216999,
+        "fcf": 8455499776,
+        "revenue_growth": 0.191,
+        "earnings_growth": 0.254,
+        "dividend_yield": 0.02027,
         "valuation_flag": "data tidak cukup"
       },
       "BAC": {
-        "name": "Bank of America",
-        "price": null,
-        "per": null,
-        "pbv": null,
-        "roe": null,
-        "roa": null,
+        "name": "Bank of America Corporation",
+        "price": 46.155,
+        "per": 11.015512,
+        "pbv": 1.1757737,
+        "roe": 0.1073,
+        "roa": 0.00944,
         "der": null,
-        "npm": null,
+        "npm": 0.28064,
         "fcf": null,
-        "revenue_growth": null,
-        "earnings_growth": null,
-        "dividend_yield": null,
+        "revenue_growth": 0.034,
+        "earnings_growth": -0.125,
+        "dividend_yield": 0.02773,
         "valuation_flag": "data tidak cukup"
       }
     },
     "etf": {
       "QQQ": {
-        "name": "Invesco QQQ Trust (Nasdaq-100)",
-        "price": null,
-        "dividend_yield": null,
-        "ytd_return": null,
+        "name": "Invesco QQQ Trust",
+        "price": 649.83,
+        "dividend_yield": 0.0047,
+        "ytd_return": 7.60958,
         "expense_ratio": null,
-        "three_year_return": null
+        "three_year_return": 0.1882794
       },
       "SPY": {
-        "name": "SPDR S&P 500 ETF",
-        "price": null,
-        "dividend_yield": null,
-        "ytd_return": null,
+        "name": "State Street SPDR S&P 500 ETF Trust",
+        "price": 724.5385,
+        "dividend_yield": 0.010299999,
+        "ytd_return": 8.32861,
         "expense_ratio": null,
-        "three_year_return": null
+        "three_year_return": 0.1773037
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": null,
-        "dividend_yield": null,
-        "ytd_return": null,
+        "price": 666.0,
+        "dividend_yield": 0.011,
+        "ytd_return": 8.37905,
         "expense_ratio": null,
-        "three_year_return": null
+        "three_year_return": 0.1781427
       },
       "VTI": {
-        "name": "Vanguard Total Stock Market ETF",
-        "price": null,
-        "dividend_yield": null,
-        "ytd_return": null,
+        "name": "Vanguard Morningstar Total Stock Market ETF",
+        "price": 357.76,
+        "dividend_yield": 0.0109,
+        "ytd_return": 8.70917,
         "expense_ratio": null,
-        "three_year_return": null
+        "three_year_return": 0.1755495
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": null,
-        "dividend_yield": null,
-        "ytd_return": null,
+        "price": 56.3929,
+        "dividend_yield": 0.080299996,
+        "ytd_return": 6.14114,
         "expense_ratio": null,
-        "three_year_return": null
+        "three_year_return": 0.094185695
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": null,
-        "dividend_yield": null,
-        "ytd_return": null,
+        "price": 53.4015,
+        "dividend_yield": 0.1273,
+        "ytd_return": 3.75682,
         "expense_ratio": null,
-        "three_year_return": null
+        "three_year_return": 0.145176
       }
     },
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": null,
-        "dividend_yield": null,
-        "ytd_return": null,
+        "price": 80.3441,
+        "dividend_yield": 0.048,
+        "ytd_return": -2.8855,
         "expense_ratio": null,
-        "three_year_return": null
+        "three_year_return": -0.0125599
       },
       "AGG": {
-        "name": "iShares Core US Aggregate Bond ETF",
-        "price": null,
-        "dividend_yield": null,
-        "ytd_return": null,
+        "name": "iShares Core U.S. Aggregate Bond ETF",
+        "price": 95.52861,
+        "dividend_yield": 0.0414,
+        "ytd_return": -0.37536,
         "expense_ratio": null,
-        "three_year_return": null
+        "three_year_return": 0.0332616
       },
       "BND": {
-        "name": "Vanguard Total Bond Market ETF",
-        "price": null,
-        "dividend_yield": null,
-        "ytd_return": null,
+        "name": "Vanguard Total Bond Market Index Fund ETF Shares",
+        "price": 70.87,
+        "dividend_yield": 0.0414,
+        "ytd_return": -0.34926,
         "expense_ratio": null,
-        "three_year_return": null
+        "three_year_return": 0.0332277
       }
     }
   }
