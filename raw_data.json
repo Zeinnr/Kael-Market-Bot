@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:33:45.163397Z",
+  "generated_at": "2026-12-12T09:00:38.684189Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -108,6 +108,31 @@
     ],
     "markets": [
       {
+        "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+        "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 02:30:00 GMT"
+      },
+      {
+        "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+        "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 02:01:00 GMT"
+      },
+      {
+        "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+        "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 01:31:00 GMT"
+      },
+      {
+        "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+        "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 01:02:00 GMT"
+      },
+      {
+        "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+        "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 22:33:00 GMT"
+      },
+      {
         "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
         "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
         "published": "Fri, 11 Dec 2026 22:27:00 GMT"
@@ -121,31 +146,6 @@
         "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
         "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
         "published": "Fri, 11 Dec 2026 22:08:00 GMT"
-      },
-      {
-        "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-        "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-        "published": "Fri, 11 Dec 2026 22:00:00 GMT"
-      },
-      {
-        "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-        "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-        "published": "Fri, 11 Dec 2026 21:41:00 GMT"
-      },
-      {
-        "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-        "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-        "published": "Fri, 11 Dec 2026 21:29:00 GMT"
-      },
-      {
-        "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-        "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-        "published": "Fri, 11 Dec 2026 21:00:00 GMT"
-      },
-      {
-        "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-        "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-        "published": "Fri, 11 Dec 2026 20:59:00 GMT"
       }
     ],
     "crypto": [
@@ -174,7 +174,7 @@
       "ORCL": {
         "name": "Oracle Corporation",
         "price": 97.18,
-        "per": 15.231975,
+        "per": 15.303937,
         "pbv": 4.753473,
         "roe": 0.41192,
         "roa": 0.06357,
@@ -324,7 +324,7 @@
       "TSM": {
         "name": "Taiwan Semiconductor Manufactur",
         "price": 330.97,
-        "per": 21.449772,
+        "per": 21.889551,
         "pbv": 63.57326,
         "roe": 0.4186,
         "roa": 0.20581,
@@ -341,7 +341,7 @@
       "BLK": {
         "name": "BlackRock, Inc.",
         "price": 1087.12,
-        "per": 24.752277,
+        "per": 24.662432,
         "pbv": 2.8913229,
         "roe": 0.11607,
         "roa": 0.03847,
