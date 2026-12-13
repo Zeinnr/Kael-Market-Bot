@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:10:12.854004Z",
+  "generated_at": "2026-12-13T07:14:08.534607Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -108,6 +108,21 @@
     ],
     "markets": [
       {
+        "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+        "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 23:00:00 GMT"
+      },
+      {
+        "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+        "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 22:45:00 GMT"
+      },
+      {
+        "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+        "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+        "published": "Sat, 12 Dec 2026 22:30:00 GMT"
+      },
+      {
         "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
         "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
         "published": "Sat, 12 Dec 2026 19:50:00 GMT"
@@ -131,21 +146,6 @@
         "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
         "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
         "published": "Sat, 12 Dec 2026 17:57:00 GMT"
-      },
-      {
-        "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-        "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-        "published": "Sat, 12 Dec 2026 17:45:00 GMT"
-      },
-      {
-        "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-        "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-        "published": "Sat, 12 Dec 2026 17:30:00 GMT"
-      },
-      {
-        "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-        "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-        "published": "Sat, 12 Dec 2026 17:27:00 GMT"
       }
     ],
     "crypto": [
@@ -376,31 +376,31 @@
         "dividend_yield": 0.0047,
         "ytd_return": 7.60958,
         "expense_ratio": null,
-        "three_year_return": 0.1793788
+        "three_year_return": 0.18095791
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 703.6131,
+        "price": 705.60315,
         "dividend_yield": 0.010299999,
         "ytd_return": 8.32861,
         "expense_ratio": null,
-        "three_year_return": 0.16595641
+        "three_year_return": 0.16543539
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 646.72,
+        "price": 648.56,
         "dividend_yield": 0.011,
         "ytd_return": 8.37905,
         "expense_ratio": null,
-        "three_year_return": 0.1668394
+        "three_year_return": 0.16635521
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 347.51,
+        "price": 348.36,
         "dividend_yield": 0.0109,
         "ytd_return": 8.70917,
         "expense_ratio": null,
-        "three_year_return": 0.1641436
+        "three_year_return": 0.1635457
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
@@ -408,41 +408,41 @@
         "dividend_yield": 0.080299996,
         "ytd_return": 6.14114,
         "expense_ratio": null,
-        "three_year_return": 0.0870876
+        "three_year_return": 0.0856858
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 52.2033,
+        "price": 52.8613,
         "dividend_yield": 0.1273,
         "ytd_return": 3.75682,
         "expense_ratio": null,
-        "three_year_return": 0.1381567
+        "three_year_return": 0.1413179
       }
     },
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 81.5134,
+        "price": 81.70279,
         "dividend_yield": 0.048,
         "ytd_return": -2.8855,
         "expense_ratio": null,
-        "three_year_return": -0.0061001005
+        "three_year_return": -0.004464
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 96.0375,
+        "price": 96.15322,
         "dividend_yield": 0.0414,
         "ytd_return": -0.37536,
         "expense_ratio": null,
-        "three_year_return": 0.0366935
+        "three_year_return": 0.0370173
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 71.24,
+        "price": 71.31,
         "dividend_yield": 0.0414,
         "ytd_return": -0.34926,
         "expense_ratio": null,
-        "three_year_return": 0.0364573
+        "three_year_return": 0.036821302
       }
     }
   },
@@ -618,6 +618,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChxWz2L6wQsaUt1aaKNkx\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChyK37NuC7TQZnHPzZ34R\"}"
   }
 }
