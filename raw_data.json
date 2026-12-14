@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:30:31.122484Z",
+  "generated_at": "2026-12-14T07:18:24.139153Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -249,7 +249,7 @@
       "GOOG": {
         "name": "Alphabet Inc.",
         "price": 264.8,
-        "per": 14.017999,
+        "per": 13.827676,
         "pbv": 4.9360623,
         "roe": 0.44286,
         "roa": 0.12743,
@@ -356,7 +356,7 @@
       "BAC": {
         "name": "Bank of America Corporation",
         "price": 45.33,
-        "per": 10.844499,
+        "per": 10.818616,
         "pbv": 1.1547574,
         "roe": 0.1073,
         "roa": 0.00944,
