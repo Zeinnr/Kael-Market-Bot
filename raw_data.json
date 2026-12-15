@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:43:27.651385Z",
+  "generated_at": "2026-12-15T13:36:08.336746Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -66,7 +66,17 @@
     ],
     "ai_tech": [
       {
-        "title": "The AI clone economy",
+        "title": "The Download: Teaching robots to move and the AI clone economy",
+        "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+        "published": "Tue, 15 Dec 2026 13:10:00 +0000"
+      },
+      {
+        "title": "AI taught robots to think. Now they need to learn to move.",
+        "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+        "published": "Tue, 15 Dec 2026 08:24:23 +0000"
+      },
+      {
+        "title": "We might be easier to clone than we think",
         "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
         "published": "Mon, 14 Dec 2026 18:07:49 +0000"
       },
@@ -94,58 +104,48 @@
         "title": "Four not-quite-breakthroughs that will shape 2027",
         "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
         "published": "Fri, 11 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-        "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-        "published": "Fri, 11 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "The Download: An AI doomsday forecast and the end of gas stations",
-        "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-        "published": "Thu, 10 Dec 2026 13:10:00 +0000"
       }
     ],
     "markets": [
       {
-        "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-        "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-        "published": "Mon, 14 Dec 2026 23:30:00 GMT"
+        "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+        "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+        "published": "Tue, 15 Dec 2026 13:30:00 GMT"
       },
       {
         "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
         "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-        "published": "Mon, 14 Dec 2026 23:12:00 GMT"
+        "published": "Tue, 15 Dec 2026 13:30:00 GMT"
       },
       {
-        "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-        "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-        "published": "Mon, 14 Dec 2026 22:12:00 GMT"
+        "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+        "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+        "published": "Tue, 15 Dec 2026 12:34:00 GMT"
       },
       {
-        "title": "Why this stock-market correction still hasn’t hit bottom",
-        "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
-        "published": "Mon, 14 Dec 2026 21:59:00 GMT"
+        "title": "Stocks are in correction. A recession signal is close.",
+        "link": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
+        "published": "Tue, 15 Dec 2026 12:31:00 GMT"
+      },
+      {
+        "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+        "link": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories",
+        "published": "Tue, 15 Dec 2026 12:30:00 GMT"
       },
       {
         "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
         "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
-        "published": "Mon, 14 Dec 2026 21:52:00 GMT"
+        "published": "Tue, 15 Dec 2026 12:30:00 GMT"
       },
       {
-        "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
-        "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
-        "published": "Mon, 14 Dec 2026 21:39:00 GMT"
+        "title": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
+        "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+        "published": "Tue, 15 Dec 2026 12:18:00 GMT"
       },
       {
-        "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-        "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-        "published": "Mon, 14 Dec 2026 21:30:00 GMT"
-      },
-      {
-        "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-        "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-        "published": "Mon, 14 Dec 2026 21:25:00 GMT"
+        "title": "Despite the stock-market selloff, fund managers are bullish. And that’s why Bank of America is still bearish.",
+        "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+        "published": "Tue, 15 Dec 2026 11:53:00 GMT"
       }
     ],
     "crypto": [
@@ -165,7 +165,7 @@
         "roa": 0.56036,
         "der": 14.517,
         "npm": 0.62535,
-        "fcf": 98337628160,
+        "fcf": 77337624576,
         "revenue_growth": 1.032,
         "earnings_growth": 1.077,
         "dividend_yield": 0.00809,
@@ -174,15 +174,15 @@
       "ORCL": {
         "name": "Oracle Corporation",
         "price": 98.6,
-        "per": 15.454545,
-        "pbv": 4.822931,
-        "roe": 0.41192,
-        "roa": 0.06357,
-        "der": 251.716,
-        "npm": 0.2636,
-        "fcf": -45853626368,
-        "revenue_growth": 0.296,
-        "earnings_growth": 0.545,
+        "per": 16.825937,
+        "pbv": 3.706906,
+        "roe": 0.31636,
+        "roa": 0.06283,
+        "der": 211.283,
+        "npm": 0.22804001,
+        "fcf": -48371499008,
+        "revenue_growth": 0.376,
+        "earnings_growth": -0.249,
         "dividend_yield": 0.02028,
         "valuation_flag": "fair relatif ke peer group"
       },
@@ -372,7 +372,7 @@
     "etf": {
       "QQQ": {
         "name": "Invesco QQQ Trust",
-        "price": 640.69,
+        "price": 631.9,
         "dividend_yield": 0.0047,
         "ytd_return": 7.60958,
         "expense_ratio": null,
@@ -380,7 +380,7 @@
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 705.60315,
+        "price": 697.50116,
         "dividend_yield": 0.010299999,
         "ytd_return": 8.32861,
         "expense_ratio": null,
@@ -388,7 +388,7 @@
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 648.56,
+        "price": 641.09,
         "dividend_yield": 0.011,
         "ytd_return": 8.37905,
         "expense_ratio": null,
@@ -396,7 +396,7 @@
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 348.36,
+        "price": 344.53,
         "dividend_yield": 0.0109,
         "ytd_return": 8.70917,
         "expense_ratio": null,
@@ -404,7 +404,7 @@
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": 55.2342,
+        "price": 54.7388,
         "dividend_yield": 0.080299996,
         "ytd_return": 6.14114,
         "expense_ratio": null,
@@ -412,7 +412,7 @@
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 52.8613,
+        "price": 52.2441,
         "dividend_yield": 0.1273,
         "ytd_return": 3.75682,
         "expense_ratio": null,
@@ -422,7 +422,7 @@
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 81.70279,
+        "price": 82.30119,
         "dividend_yield": 0.048,
         "ytd_return": -2.8855,
         "expense_ratio": null,
@@ -430,7 +430,7 @@
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 96.15322,
+        "price": 96.40118,
         "dividend_yield": 0.0414,
         "ytd_return": -0.37536,
         "expense_ratio": null,
@@ -438,7 +438,7 @@
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 71.31,
+        "price": 71.5,
         "dividend_yield": 0.0414,
         "ytd_return": -0.34926,
         "expense_ratio": null,
