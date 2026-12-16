@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:40:34.925825Z",
+  "generated_at": "2026-12-16T08:17:22.431039Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -108,6 +108,21 @@
     ],
     "markets": [
       {
+        "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+        "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 02:30:00 GMT"
+      },
+      {
+        "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+        "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 02:15:00 GMT"
+      },
+      {
+        "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+        "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 02:00:00 GMT"
+      },
+      {
         "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
         "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
         "published": "Wed, 16 Dec 2026 01:35:00 GMT"
@@ -116,16 +131,6 @@
         "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
         "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
         "published": "Wed, 16 Dec 2026 00:15:00 GMT"
-      },
-      {
-        "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-        "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-        "published": "Tue, 15 Dec 2026 23:45:00 GMT"
-      },
-      {
-        "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-        "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-        "published": "Tue, 15 Dec 2026 23:31:00 GMT"
       },
       {
         "title": "Warren Buffett’s will: Radical transparency or TMI?",
@@ -141,11 +146,6 @@
         "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
         "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
         "published": "Tue, 15 Dec 2026 21:44:00 GMT"
-      },
-      {
-        "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-        "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-        "published": "Tue, 15 Dec 2026 21:24:00 GMT"
       }
     ],
     "crypto": [
