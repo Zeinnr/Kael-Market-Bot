@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:39:42.055508Z",
+  "generated_at": "2026-12-18T11:42:02.624609Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -66,6 +66,16 @@
     ],
     "ai_tech": [
       {
+        "title": "Why people aren’t always onboard with longevity research",
+        "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+        "published": "Fri, 18 Dec 2026 10:00:00 +0000"
+      },
+      {
+        "title": "The shocking methane math of the data center boom",
+        "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+        "published": "Fri, 18 Dec 2026 10:00:00 +0000"
+      },
+      {
         "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
         "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
         "published": "Thu, 17 Dec 2026 18:30:17 +0000"
@@ -94,58 +104,48 @@
         "title": "Bots have taken over the internet. The data confirms it",
         "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
         "published": "Wed, 16 Dec 2026 14:00:00 +0000"
-      },
-      {
-        "title": "Modernizing enterprise infrastructure for AI",
-        "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-        "published": "Wed, 16 Dec 2026 13:30:00 +0000"
-      },
-      {
-        "title": "Making data security an advantage in the AI era",
-        "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-        "published": "Wed, 16 Dec 2026 13:00:00 +0000"
       }
     ],
     "markets": [
       {
-        "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-        "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-        "published": "Thu, 17 Dec 2026 21:28:00 GMT"
+        "title": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+        "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 11:40:00 GMT"
       },
       {
-        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-        "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-        "published": "Thu, 17 Dec 2026 21:15:00 GMT"
+        "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+        "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 10:16:00 GMT"
+      },
+      {
+        "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+        "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 10:14:00 GMT"
+      },
+      {
+        "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+        "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 09:07:00 GMT"
       },
       {
         "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
         "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-        "published": "Thu, 17 Dec 2026 21:00:00 GMT"
+        "published": "Fri, 18 Dec 2026 01:45:00 GMT"
+      },
+      {
+        "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+        "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 01:07:00 GMT"
+      },
+      {
+        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+        "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 00:00:00 GMT"
       },
       {
         "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
         "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-        "published": "Thu, 17 Dec 2026 20:45:00 GMT"
-      },
-      {
-        "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
-        "link": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
-        "published": "Thu, 17 Dec 2026 20:43:00 GMT"
-      },
-      {
-        "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-        "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-        "published": "Thu, 17 Dec 2026 20:34:00 GMT"
-      },
-      {
-        "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-        "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-        "published": "Thu, 17 Dec 2026 20:06:00 GMT"
-      },
-      {
-        "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
-        "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
-        "published": "Thu, 17 Dec 2026 19:42:00 GMT"
+        "published": "Thu, 17 Dec 2026 23:18:00 GMT"
       }
     ],
     "crypto": [
@@ -219,7 +219,7 @@
       "AMZN": {
         "name": "Amazon.com, Inc.",
         "price": 259.43,
-        "per": 20.638823,
+        "per": 20.972513,
         "pbv": 4.57089,
         "roe": 0.27416,
         "roa": 0.06618,
@@ -279,7 +279,7 @@
       "PLTR": {
         "name": "Palantir Technologies Inc.",
         "price": 194.8,
-        "per": 130.73825,
+        "per": 128.1579,
         "pbv": 41.79361,
         "roe": 0.40907001,
         "roa": 0.19313999,
@@ -372,7 +372,7 @@
     "etf": {
       "QQQ": {
         "name": "Invesco QQQ Trust",
-        "price": 639.25,
+        "price": 667.34,
         "dividend_yield": 0.0047,
         "ytd_return": 7.60958,
         "expense_ratio": null,
@@ -380,7 +380,7 @@
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 696.5814,
+        "price": 718.748,
         "dividend_yield": 0.010299999,
         "ytd_return": 8.32861,
         "expense_ratio": null,
@@ -388,7 +388,7 @@
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 640.24,
+        "price": 660.68,
         "dividend_yield": 0.011,
         "ytd_return": 8.37905,
         "expense_ratio": null,
@@ -396,7 +396,7 @@
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 344.07,
+        "price": 354.6,
         "dividend_yield": 0.0109,
         "ytd_return": 8.70917,
         "expense_ratio": null,
@@ -404,7 +404,7 @@
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": 54.5209,
+        "price": 55.6575,
         "dividend_yield": 0.080299996,
         "ytd_return": 6.14114,
         "expense_ratio": null,
@@ -412,7 +412,7 @@
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 52.7829,
+        "price": 54.5113,
         "dividend_yield": 0.1273,
         "ytd_return": 3.75682,
         "expense_ratio": null,
@@ -422,7 +422,7 @@
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 81.59378,
+        "price": 80.55191,
         "dividend_yield": 0.048,
         "ytd_return": -2.8855,
         "expense_ratio": null,
@@ -430,7 +430,7 @@
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 96.18363,
+        "price": 95.7401,
         "dividend_yield": 0.0414,
         "ytd_return": -0.37536,
         "expense_ratio": null,
@@ -438,7 +438,7 @@
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 71.34,
+        "price": 70.75,
         "dividend_yield": 0.0414,
         "ytd_return": -0.34926,
         "expense_ratio": null,
