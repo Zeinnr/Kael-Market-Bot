@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:45:35.643620Z",
+  "generated_at": "2026-12-20T11:17:44.480608Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -108,9 +108,24 @@
     ],
     "markets": [
       {
+        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+        "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+        "published": "Sat, 19 Dec 2026 23:00:00 GMT"
+      },
+      {
         "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
         "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-        "published": "Sat, 19 Dec 2026 20:30:00 GMT"
+        "published": "Sat, 19 Dec 2026 22:00:00 GMT"
+      },
+      {
+        "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+        "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+        "published": "Sat, 19 Dec 2026 22:00:00 GMT"
+      },
+      {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "published": "Sat, 19 Dec 2026 21:30:00 GMT"
       },
       {
         "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -128,24 +143,9 @@
         "published": "Sat, 19 Dec 2026 19:31:00 GMT"
       },
       {
-        "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-        "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-        "published": "Sat, 19 Dec 2026 19:31:00 GMT"
-      },
-      {
         "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
         "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
         "published": "Sat, 19 Dec 2026 15:13:00 GMT"
-      },
-      {
-        "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-        "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-        "published": "Sat, 19 Dec 2026 15:00:00 GMT"
-      },
-      {
-        "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-        "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-        "published": "Sat, 19 Dec 2026 15:00:00 GMT"
       }
     ],
     "crypto": [
@@ -204,7 +204,7 @@
       "TSLA": {
         "name": "Tesla, Inc.",
         "price": 393.33,
-        "per": 437.03333,
+        "per": 414.03156,
         "pbv": 17.413229,
         "roe": 0.03844,
         "roa": 0.01512,
