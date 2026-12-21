@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:41:52.132997Z",
+  "generated_at": "2026-12-21T23:56:50.201398Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -45,10 +45,10 @@
     },
     "DGS10": {
       "label": "US 10-Year Treasury Yield",
-      "date": "2026-12-17",
-      "value": 4.99,
-      "previous_value": 4.9,
-      "change_pct": 1.84
+      "date": "2026-12-18",
+      "value": 4.98,
+      "previous_value": 4.99,
+      "change_pct": -0.2
     },
     "GDP": {
       "label": "GDP (Kuartalan)",
@@ -65,6 +65,11 @@
       }
     ],
     "ai_tech": [
+      {
+        "title": "Why biologists sense an AI reckoning ahead",
+        "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+        "published": "Mon, 21 Dec 2026 19:26:41 +0000"
+      },
       {
         "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
         "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
@@ -99,53 +104,48 @@
         "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
         "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
         "published": "Thu, 17 Dec 2026 13:10:00 +0000"
-      },
-      {
-        "title": "Why is the world so worried about China’s control of rare earths?",
-        "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-        "published": "Thu, 17 Dec 2026 11:00:00 +0000"
       }
     ],
     "markets": [
       {
-        "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-        "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 13:04:00 GMT"
-      },
-      {
-        "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-        "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 12:24:00 GMT"
-      },
-      {
-        "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-        "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 12:24:00 GMT"
-      },
-      {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 12:15:00 GMT"
-      },
-      {
-        "title": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
-        "link": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 12:00:00 GMT"
-      },
-      {
-        "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-        "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 11:21:00 GMT"
+        "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+        "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 23:45:00 GMT"
       },
       {
         "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
         "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 11:15:00 GMT"
+        "published": "Mon, 21 Dec 2026 23:35:00 GMT"
       },
       {
-        "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
-        "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
-        "published": "Mon, 21 Dec 2026 10:21:00 GMT"
+        "title": "Is it fair to ask a family member for a loan right before Christmas?",
+        "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 23:30:00 GMT"
+      },
+      {
+        "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+        "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 23:25:00 GMT"
+      },
+      {
+        "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+        "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 22:47:00 GMT"
+      },
+      {
+        "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+        "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 22:07:00 GMT"
+      },
+      {
+        "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+        "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 21:47:00 GMT"
+      },
+      {
+        "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+        "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 21:32:00 GMT"
       }
     ],
     "crypto": [
@@ -158,9 +158,9 @@
     "big_tech": {
       "NVDA": {
         "name": "NVIDIA Corporation",
-        "price": 141.22,
-        "per": 14.802936,
-        "pbv": 12.743188,
+        "price": 141.44,
+        "per": 14.825996,
+        "pbv": 12.76304,
         "roe": 1.17364,
         "roa": 0.56036,
         "der": 14.517,
@@ -168,14 +168,14 @@
         "fcf": 77337624576,
         "revenue_growth": 1.032,
         "earnings_growth": 1.077,
-        "dividend_yield": 0.00708,
+        "dividend_yield": 0.00707,
         "valuation_flag": "fair relatif ke peer group"
       },
       "ORCL": {
         "name": "Oracle Corporation",
-        "price": 120.46,
-        "per": 20.486395,
-        "pbv": 4.9569974,
+        "price": 120.98,
+        "per": 20.574831,
+        "pbv": 4.978396,
         "roe": 0.31636,
         "roa": 0.062989995,
         "der": 229.895,
@@ -183,14 +183,14 @@
         "fcf": -53859749888,
         "revenue_growth": 0.376,
         "earnings_growth": -0.248,
-        "dividend_yield": 0.0166,
+        "dividend_yield": 0.01653,
         "valuation_flag": "fair relatif ke peer group"
       },
       "AAPL": {
         "name": "Apple Inc.",
-        "price": 337.76,
-        "per": 36.59372,
-        "pbv": 43.791004,
+        "price": 342.01,
+        "per": 37.054173,
+        "pbv": 44.342022,
         "roe": 1.42257,
         "roa": 0.25868,
         "der": 84.286,
@@ -198,14 +198,14 @@
         "fcf": 105658376192,
         "revenue_growth": 0.117,
         "earnings_growth": 0.141,
-        "dividend_yield": 0.0032,
+        "dividend_yield": 0.00316,
         "valuation_flag": "fair relatif ke peer group"
       },
       "TSLA": {
         "name": "Tesla, Inc.",
-        "price": 393.33,
-        "per": 437.03333,
-        "pbv": 17.413229,
+        "price": 391.54,
+        "per": 412.14737,
+        "pbv": 17.333984,
         "roe": 0.03844,
         "roa": 0.01512,
         "der": 18.295,
@@ -218,9 +218,9 @@
       },
       "AMZN": {
         "name": "Amazon.com, Inc.",
-        "price": 264.38,
-        "per": 21.372677,
-        "pbv": 4.658104,
+        "price": 269.62,
+        "per": 21.796282,
+        "pbv": 4.7504272,
         "roe": 0.27416,
         "roa": 0.06618,
         "der": 49.681,
@@ -233,9 +233,9 @@
       },
       "MSFT": {
         "name": "Microsoft Corporation",
-        "price": 452.15,
-        "per": 23.598642,
-        "pbv": 7.1372194,
+        "price": 458.76,
+        "per": 23.943634,
+        "pbv": 7.241559,
         "roe": 0.34221,
         "roa": 0.14408,
         "der": 28.465,
@@ -243,14 +243,14 @@
         "fcf": 2994125056,
         "revenue_growth": 0.188,
         "earnings_growth": 0.323,
-        "dividend_yield": 0.00867,
+        "dividend_yield": 0.00854,
         "valuation_flag": "fair relatif ke peer group"
       },
       "GOOG": {
         "name": "Alphabet Inc.",
-        "price": 278.61,
-        "per": 14.376161,
-        "pbv": 5.1934905,
+        "price": 285.87,
+        "per": 14.750774,
+        "pbv": 5.328822,
         "roe": 0.44286,
         "roa": 0.12743,
         "der": 22.187,
@@ -258,14 +258,14 @@
         "fcf": -1162499968,
         "revenue_growth": 0.247,
         "earnings_growth": -0.262,
-        "dividend_yield": 0.00316,
+        "dividend_yield": 0.00308,
         "valuation_flag": "fair relatif ke peer group"
       },
       "META": {
         "name": "Meta Platforms, Inc.",
-        "price": 712.46,
-        "per": 24.307747,
-        "pbv": 6.6855593,
+        "price": 722.49,
+        "per": 24.649948,
+        "pbv": 6.7796783,
         "roe": 0.32264,
         "roa": 0.14577,
         "der": 42.161,
@@ -273,14 +273,14 @@
         "fcf": 16848499712,
         "revenue_growth": 0.261,
         "earnings_growth": 2.648,
-        "dividend_yield": 0.00295,
+        "dividend_yield": 0.00291,
         "valuation_flag": "fair relatif ke peer group"
       },
       "PLTR": {
         "name": "Palantir Technologies Inc.",
-        "price": 204.26,
-        "per": 134.38158,
-        "pbv": 43.823215,
+        "price": 207.04,
+        "per": 138.95302,
+        "pbv": 44.419655,
         "roe": 0.40907001,
         "roa": 0.19313999,
         "der": 1.986,
@@ -293,9 +293,9 @@
       },
       "INTC": {
         "name": "Intel Corporation",
-        "price": 58.8,
+        "price": 59.2,
         "per": null,
-        "pbv": 2.7170646,
+        "pbv": 2.7355483,
         "roe": -0.0962,
         "roa": 0.01783,
         "der": 38.108,
@@ -308,9 +308,9 @@
       },
       "ASML": {
         "name": "ASML Holding N.V. - New York Re",
-        "price": 1434.43,
-        "per": 35.400543,
-        "pbv": 1231.6719,
+        "price": 1408.56,
+        "per": 34.762093,
+        "pbv": 1209.4586,
         "roe": 0.65636003,
         "roa": 0.18277,
         "der": 8.897,
@@ -318,14 +318,14 @@
         "fcf": 10374124544,
         "revenue_growth": 0.552,
         "earnings_growth": 1.359,
-        "dividend_yield": 0.00649,
+        "dividend_yield": 0.00661,
         "valuation_flag": "fair relatif ke peer group"
       },
       "TSM": {
         "name": "Taiwan Semiconductor Manufactur",
-        "price": 355.06,
-        "per": 23.146023,
-        "pbv": 68.20051,
+        "price": 358.04,
+        "per": 23.340286,
+        "pbv": 68.77291,
         "roe": 0.4186,
         "roa": 0.20581,
         "der": 15.188,
@@ -333,16 +333,16 @@
         "fcf": 1042594725888,
         "revenue_growth": 0.509,
         "earnings_growth": 0.687,
-        "dividend_yield": 0.01135,
+        "dividend_yield": 0.01126,
         "valuation_flag": "fair relatif ke peer group"
       }
     },
     "financials": {
       "BLK": {
         "name": "BlackRock, Inc.",
-        "price": 1106.31,
-        "per": 24.888865,
-        "pbv": 2.942361,
+        "price": 1117.8,
+        "per": 25.147358,
+        "pbv": 2.97292,
         "roe": 0.11607,
         "roa": 0.03847,
         "der": 22.11,
@@ -350,14 +350,14 @@
         "fcf": 8455499776,
         "revenue_growth": 0.191,
         "earnings_growth": 0.254,
-        "dividend_yield": 0.02072,
+        "dividend_yield": 0.0205,
         "valuation_flag": "data tidak cukup"
       },
       "BAC": {
         "name": "Bank of America Corporation",
-        "price": 46.56,
-        "per": 11.007092,
-        "pbv": 1.186091,
+        "price": 46.9,
+        "per": 11.087471,
+        "pbv": 1.1947522,
         "roe": 0.1073,
         "roa": 0.00944,
         "der": null,
@@ -365,7 +365,7 @@
         "fcf": null,
         "revenue_growth": 0.034,
         "earnings_growth": -0.125,
-        "dividend_yield": 0.02749,
+        "dividend_yield": 0.02729,
         "valuation_flag": "data tidak cukup"
       }
     },
@@ -484,25 +484,25 @@
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "per": 437.03333
+        "per": 412.14737
       },
       {
         "ticker": "PLTR",
         "name": "Palantir Technologies Inc.",
-        "per": 134.38158
+        "per": 138.95302
       }
     ],
     "equity_ranking": [
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
-        "composite_score": 1.128,
+        "composite_score": 1.13,
         "components_used": 9
       },
       {
         "ticker": "PLTR",
         "name": "Palantir Technologies Inc.",
-        "composite_score": 0.591,
+        "composite_score": 0.579,
         "components_used": 8
       },
       {
@@ -520,7 +520,7 @@
       {
         "ticker": "AAPL",
         "name": "Apple Inc.",
-        "composite_score": 0.092,
+        "composite_score": 0.091,
         "components_used": 9
       },
       {
@@ -538,31 +538,31 @@
       {
         "ticker": "BLK",
         "name": "BlackRock, Inc.",
-        "composite_score": -0.028,
+        "composite_score": -0.029,
         "components_used": 9
       },
       {
         "ticker": "ASML",
         "name": "ASML Holding N.V. - New York Re",
-        "composite_score": -0.056,
+        "composite_score": -0.053,
         "components_used": 9
       },
       {
         "ticker": "BAC",
         "name": "Bank of America Corporation",
-        "composite_score": -0.082,
+        "composite_score": -0.08,
         "components_used": 8
       },
       {
         "ticker": "AMZN",
         "name": "Amazon.com, Inc.",
-        "composite_score": -0.287,
+        "composite_score": -0.286,
         "components_used": 8
       },
       {
         "ticker": "ORCL",
         "name": "Oracle Corporation",
-        "composite_score": -0.416,
+        "composite_score": -0.414,
         "components_used": 9
       },
       {
@@ -574,7 +574,7 @@
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "composite_score": -0.999,
+        "composite_score": -0.995,
         "components_used": 8
       }
     ],
@@ -618,6 +618,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiEy5JGHLT67PVFMJtKsa\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFmyDGi8X4PMMn2rmNuy\"}"
   }
 }
