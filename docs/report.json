@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:39:53.118558Z",
+  "generated_at": "2026-12-23T12:48:18.034771Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -66,6 +66,11 @@
     ],
     "ai_tech": [
       {
+        "title": "This astrophysicist’s techniques could reveal the very first stars",
+        "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+        "published": "Wed, 23 Dec 2026 10:00:00 +0000"
+      },
+      {
         "title": "The Download: The year’s worst tech and biology’s AI reckoning",
         "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
         "published": "Tue, 22 Dec 2026 13:10:00 +0000"
@@ -99,53 +104,48 @@
         "title": "The Download: Changing Hollywood’s longevity narrative",
         "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
         "published": "Fri, 18 Dec 2026 13:10:00 +0000"
-      },
-      {
-        "title": "Why people aren’t always on board with longevity research",
-        "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-        "published": "Fri, 18 Dec 2026 10:00:00 +0000"
       }
     ],
     "markets": [
       {
-        "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-        "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 21:45:00 GMT"
-      },
-      {
-        "title": "Is it fair to ask a family member for a loan right before Christmas?",
-        "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 21:30:00 GMT"
-      },
-      {
-        "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-        "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 21:18:00 GMT"
-      },
-      {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 21:00:00 GMT"
-      },
-      {
-        "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-        "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 21:00:00 GMT"
-      },
-      {
-        "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-        "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 21:00:00 GMT"
-      },
-      {
-        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 20:45:00 GMT"
+        "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
+        "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 12:36:00 GMT"
       },
       {
         "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
         "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-        "published": "Tue, 22 Dec 2026 20:19:00 GMT"
+        "published": "Wed, 23 Dec 2026 12:31:00 GMT"
+      },
+      {
+        "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+        "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 12:20:00 GMT"
+      },
+      {
+        "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+        "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 12:15:00 GMT"
+      },
+      {
+        "title": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+        "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 12:05:00 GMT"
+      },
+      {
+        "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+        "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 11:52:00 GMT"
+      },
+      {
+        "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+        "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 11:19:00 GMT"
+      },
+      {
+        "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+        "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 11:16:00 GMT"
       }
     ],
     "crypto": [
@@ -159,7 +159,7 @@
       "NVDA": {
         "name": "NVIDIA Corporation",
         "price": 134.93,
-        "per": 14.493017,
+        "per": 15.1948185,
         "pbv": 12.1756,
         "roe": 1.17364,
         "roa": 0.56036,
@@ -174,7 +174,7 @@
       "ORCL": {
         "name": "Oracle Corporation",
         "price": 118.06,
-        "per": 20.146757,
+        "per": 20.63986,
         "pbv": 4.858236,
         "roe": 0.31636,
         "roa": 0.062989995,
@@ -189,7 +189,7 @@
       "AAPL": {
         "name": "Apple Inc.",
         "price": 341.54,
-        "per": 38.03341,
+        "per": 38.07581,
         "pbv": 44.281086,
         "roe": 1.42257,
         "roa": 0.25868,
@@ -324,7 +324,7 @@
       "TSM": {
         "name": "Taiwan Semiconductor Manufactur",
         "price": 347.09,
-        "per": 22.49449,
+        "per": 23.201202,
         "pbv": 66.66962,
         "roe": 0.4186,
         "roa": 0.20581,
@@ -341,7 +341,7 @@
       "BLK": {
         "name": "BlackRock, Inc.",
         "price": 1118.57,
-        "per": 25.468351,
+        "per": 25.450966,
         "pbv": 2.9749677,
         "roe": 0.11607,
         "roa": 0.03847,
@@ -372,7 +372,7 @@
     "etf": {
       "QQQ": {
         "name": "Invesco QQQ Trust",
-        "price": 667.34,
+        "price": 669.17,
         "dividend_yield": 0.0047,
         "ytd_return": 7.60958,
         "expense_ratio": null,
@@ -380,7 +380,7 @@
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 718.748,
+        "price": 731.66,
         "dividend_yield": 0.010299999,
         "ytd_return": 8.32861,
         "expense_ratio": null,
@@ -388,7 +388,7 @@
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 660.68,
+        "price": 669.86,
         "dividend_yield": 0.011,
         "ytd_return": 8.37905,
         "expense_ratio": null,
@@ -396,7 +396,7 @@
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 354.6,
+        "price": 359.16,
         "dividend_yield": 0.0109,
         "ytd_return": 8.70917,
         "expense_ratio": null,
@@ -404,7 +404,7 @@
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": 55.6575,
+        "price": 56.4185,
         "dividend_yield": 0.080299996,
         "ytd_return": 6.14114,
         "expense_ratio": null,
@@ -412,7 +412,7 @@
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 54.5113,
+        "price": 54.9062,
         "dividend_yield": 0.1273,
         "ytd_return": 3.75682,
         "expense_ratio": null,
@@ -422,7 +422,7 @@
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 80.55191,
+        "price": 79.86106,
         "dividend_yield": 0.048,
         "ytd_return": -2.8855,
         "expense_ratio": null,
@@ -430,7 +430,7 @@
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 95.7401,
+        "price": 95.29818,
         "dividend_yield": 0.0414,
         "ytd_return": -0.37536,
         "expense_ratio": null,
@@ -438,7 +438,7 @@
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 70.75,
+        "price": 70.7,
         "dividend_yield": 0.0414,
         "ytd_return": -0.34926,
         "expense_ratio": null,
@@ -496,7 +496,7 @@
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
-        "composite_score": 1.134,
+        "composite_score": 1.133,
         "components_used": 9
       },
       {
@@ -508,7 +508,7 @@
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufactur",
-        "composite_score": 0.369,
+        "composite_score": 0.368,
         "components_used": 9
       },
       {
@@ -526,7 +526,7 @@
       {
         "ticker": "MSFT",
         "name": "Microsoft Corporation",
-        "composite_score": 0.033,
+        "composite_score": 0.034,
         "components_used": 9
       },
       {
@@ -618,6 +618,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiHZunMHfwuTkNALLGrQ5\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiJgcChpUjcz2P524PBme\"}"
   }
 }
