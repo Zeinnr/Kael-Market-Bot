@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:27:43.255152Z",
+  "generated_at": "2026-12-24T12:53:37.226104Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -66,6 +66,11 @@
     ],
     "ai_tech": [
       {
+        "title": "AI is giving people an extreme case of future shock",
+        "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "published": "Thu, 24 Dec 2026 10:00:00 +0000"
+      },
+      {
         "title": "The problem with crop-based jet fuel",
         "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
         "published": "Wed, 23 Dec 2026 17:00:00 +0000"
@@ -99,53 +104,48 @@
         "title": "AI in science: 5 existential questions, answered",
         "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
         "published": "Tue, 22 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "MIT Technology Review’s most popular stories of 2026",
-        "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-        "published": "Tue, 22 Dec 2026 10:00:00 +0000"
       }
     ],
     "markets": [
       {
-        "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-        "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 22:13:00 GMT"
-      },
-      {
-        "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-        "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 22:03:00 GMT"
-      },
-      {
-        "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-        "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 22:00:00 GMT"
-      },
-      {
-        "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-        "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 21:44:00 GMT"
-      },
-      {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 21:30:00 GMT"
-      },
-      {
-        "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
-        "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 21:22:00 GMT"
+        "title": "You could have over $400 in unused perks hiding in your subscriptions",
+        "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 12:48:00 GMT"
       },
       {
         "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
         "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 21:04:00 GMT"
+        "published": "Thu, 24 Dec 2026 12:46:00 GMT"
       },
       {
-        "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-        "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 21:00:00 GMT"
+        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 12:15:00 GMT"
+      },
+      {
+        "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+        "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 12:06:00 GMT"
+      },
+      {
+        "title": "Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?",
+        "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 12:05:00 GMT"
+      },
+      {
+        "title": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
+        "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 12:00:00 GMT"
+      },
+      {
+        "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
+        "link": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 11:42:00 GMT"
+      },
+      {
+        "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+        "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 11:30:00 GMT"
       }
     ],
     "crypto": [
@@ -159,7 +159,7 @@
       "NVDA": {
         "name": "NVIDIA Corporation",
         "price": 140.81,
-        "per": 15.856981,
+        "per": 15.124597,
         "pbv": 12.70619,
         "roe": 1.17364,
         "roa": 0.56036,
@@ -174,7 +174,7 @@
       "ORCL": {
         "name": "Oracle Corporation",
         "price": 117.82,
-        "per": 20.597902,
+        "per": 20.1058,
         "pbv": 4.84836,
         "roe": 0.31636,
         "roa": 0.062989995,
@@ -189,7 +189,7 @@
       "AAPL": {
         "name": "Apple Inc.",
         "price": 342.43,
-        "per": 38.175026,
+        "per": 38.13252,
         "pbv": 44.396473,
         "roe": 1.42257,
         "roa": 0.25868,
@@ -324,7 +324,7 @@
       "TSM": {
         "name": "Taiwan Semiconductor Manufactur",
         "price": 349.85,
-        "per": 23.385696,
+        "per": 22.673363,
         "pbv": 67.19977,
         "roe": 0.4186,
         "roa": 0.20581,
@@ -341,7 +341,7 @@
       "BLK": {
         "name": "BlackRock, Inc.",
         "price": 1129.72,
-        "per": 25.704664,
+        "per": 25.722223,
         "pbv": 3.0046225,
         "roe": 0.11607,
         "roa": 0.03847,
@@ -372,7 +372,7 @@
     "etf": {
       "QQQ": {
         "name": "Invesco QQQ Trust",
-        "price": 669.17,
+        "price": 677.36,
         "dividend_yield": 0.0047,
         "ytd_return": 7.60958,
         "expense_ratio": null,
@@ -380,7 +380,7 @@
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 728.5674,
+        "price": 734.59436,
         "dividend_yield": 0.010299999,
         "ytd_return": 8.32861,
         "expense_ratio": null,
@@ -388,7 +388,7 @@
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 669.86,
+        "price": 675.4,
         "dividend_yield": 0.011,
         "ytd_return": 8.37905,
         "expense_ratio": null,
@@ -396,7 +396,7 @@
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 359.16,
+        "price": 362.13,
         "dividend_yield": 0.0109,
         "ytd_return": 8.70917,
         "expense_ratio": null,
@@ -404,7 +404,7 @@
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": 56.4185,
+        "price": 56.7798,
         "dividend_yield": 0.080299996,
         "ytd_return": 6.14114,
         "expense_ratio": null,
@@ -412,7 +412,7 @@
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 54.9062,
+        "price": 55.3775,
         "dividend_yield": 0.1273,
         "ytd_return": 3.75682,
         "expense_ratio": null,
@@ -422,7 +422,7 @@
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 79.86106,
+        "price": 79.84814,
         "dividend_yield": 0.048,
         "ytd_return": -2.8855,
         "expense_ratio": null,
@@ -430,7 +430,7 @@
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 95.30575,
+        "price": 95.31631,
         "dividend_yield": 0.0414,
         "ytd_return": -0.37536,
         "expense_ratio": null,
@@ -438,7 +438,7 @@
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 70.7,
+        "price": 70.71,
         "dividend_yield": 0.0414,
         "ytd_return": -0.34926,
         "expense_ratio": null,
@@ -496,7 +496,7 @@
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
-        "composite_score": 1.128,
+        "composite_score": 1.129,
         "components_used": 9
       },
       {
@@ -508,7 +508,7 @@
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufactur",
-        "composite_score": 0.368,
+        "composite_score": 0.369,
         "components_used": 9
       },
       {
@@ -538,7 +538,7 @@
       {
         "ticker": "BLK",
         "name": "BlackRock, Inc.",
-        "composite_score": -0.033,
+        "composite_score": -0.034,
         "components_used": 9
       },
       {
@@ -550,7 +550,7 @@
       {
         "ticker": "BAC",
         "name": "Bank of America Corporation",
-        "composite_score": -0.082,
+        "composite_score": -0.083,
         "components_used": 8
       },
       {
@@ -618,6 +618,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiKSnu9KKEF5NbpFwrzYz\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiLapeRHRPMhCU66q5AZy\"}"
   }
 }
