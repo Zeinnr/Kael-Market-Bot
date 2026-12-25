@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:23:12.636410Z",
+  "generated_at": "2026-12-25T12:45:08.104497Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -66,6 +66,11 @@
     ],
     "ai_tech": [
       {
+        "title": "Tiny trackers are unlocking the lives of insects",
+        "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+        "published": "Fri, 25 Dec 2026 10:00:00 +0000"
+      },
+      {
         "title": "AI is giving people an extreme case of future shock",
         "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
         "published": "Thu, 24 Dec 2026 10:00:00 +0000"
@@ -99,18 +104,23 @@
         "title": "The Download: The year’s worst tech and biology’s AI reckoning",
         "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
         "published": "Tue, 22 Dec 2026 13:10:00 +0000"
-      },
-      {
-        "title": "AI in science: 5 existential questions, answered",
-        "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-        "published": "Tue, 22 Dec 2026 10:00:00 +0000"
       }
     ],
     "markets": [
       {
         "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
         "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 22:15:00 GMT"
+        "published": "Fri, 25 Dec 2026 12:30:00 GMT"
+      },
+      {
+        "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "published": "Fri, 25 Dec 2026 11:30:00 GMT"
+      },
+      {
+        "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+        "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+        "published": "Fri, 25 Dec 2026 10:05:00 GMT"
       },
       {
         "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -133,19 +143,9 @@
         "published": "Thu, 24 Dec 2026 20:30:00 GMT"
       },
       {
-        "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 20:00:00 GMT"
-      },
-      {
         "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
         "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
         "published": "Thu, 24 Dec 2026 19:30:00 GMT"
-      },
-      {
-        "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-        "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 19:08:00 GMT"
       }
     ],
     "crypto": [
@@ -372,77 +372,77 @@
     "etf": {
       "QQQ": {
         "name": "Invesco QQQ Trust",
-        "price": 677.36,
+        "price": 680.72,
         "dividend_yield": 0.0047,
         "ytd_return": 7.60958,
         "expense_ratio": null,
-        "three_year_return": 0.1854817
+        "three_year_return": 0.1902281
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 734.59436,
+        "price": 739.8468,
         "dividend_yield": 0.010299999,
         "ytd_return": 8.32861,
         "expense_ratio": null,
-        "three_year_return": 0.1681118
+        "three_year_return": 0.1711709
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 675.4,
+        "price": 680.23,
         "dividend_yield": 0.011,
         "ytd_return": 8.37905,
         "expense_ratio": null,
-        "three_year_return": 0.1688969
+        "three_year_return": 0.1720581
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 362.13,
+        "price": 364.68,
         "dividend_yield": 0.0109,
         "ytd_return": 8.70917,
         "expense_ratio": null,
-        "three_year_return": 0.1635268
+        "three_year_return": 0.1667362
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": 56.7798,
+        "price": 57.0483,
         "dividend_yield": 0.080299996,
         "ytd_return": 6.14114,
         "expense_ratio": null,
-        "three_year_return": 0.09070811
+        "three_year_return": 0.09289429
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 55.3775,
+        "price": 55.552,
         "dividend_yield": 0.1273,
         "ytd_return": 3.75682,
         "expense_ratio": null,
-        "three_year_return": 0.150553
+        "three_year_return": 0.1538952
       }
     },
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 79.84814,
+        "price": 79.61631,
         "dividend_yield": 0.048,
         "ytd_return": -2.8855,
         "expense_ratio": null,
-        "three_year_return": -0.025961101
+        "three_year_return": -0.025920501
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 95.31631,
+        "price": 95.29393,
         "dividend_yield": 0.0414,
         "ytd_return": -0.37536,
         "expense_ratio": null,
-        "three_year_return": 0.0274586
+        "three_year_return": 0.027638199
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 70.71,
+        "price": 70.69,
         "dividend_yield": 0.0414,
         "ytd_return": -0.34926,
         "expense_ratio": null,
-        "three_year_return": 0.0269852
+        "three_year_return": 0.027033601
       }
     }
   },
@@ -618,6 +618,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiMLFs5Eyuwnqc1dpjJZE\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNTz2uaQp5kHoQxKSM7Y\"}"
   }
 }
