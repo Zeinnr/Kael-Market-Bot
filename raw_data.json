@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:20:49.560563Z",
+  "generated_at": "2026-12-26T12:01:46.508552Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -376,7 +376,7 @@
         "dividend_yield": 0.0047,
         "ytd_return": 7.60958,
         "expense_ratio": null,
-        "three_year_return": 0.1902281
+        "three_year_return": 0.1923216
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
@@ -384,7 +384,7 @@
         "dividend_yield": 0.010299999,
         "ytd_return": 8.32861,
         "expense_ratio": null,
-        "three_year_return": 0.1711709
+        "three_year_return": 0.1742405
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
@@ -392,7 +392,7 @@
         "dividend_yield": 0.011,
         "ytd_return": 8.37905,
         "expense_ratio": null,
-        "three_year_return": 0.1720581
+        "three_year_return": 0.17511009
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
@@ -400,7 +400,7 @@
         "dividend_yield": 0.0109,
         "ytd_return": 8.70917,
         "expense_ratio": null,
-        "three_year_return": 0.1667362
+        "three_year_return": 0.1695327
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
@@ -408,7 +408,7 @@
         "dividend_yield": 0.080299996,
         "ytd_return": 6.14114,
         "expense_ratio": null,
-        "three_year_return": 0.09289429
+        "three_year_return": 0.0947521
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
@@ -416,7 +416,7 @@
         "dividend_yield": 0.1273,
         "ytd_return": 3.75682,
         "expense_ratio": null,
-        "three_year_return": 0.1538952
+        "three_year_return": 0.1550743
       }
     },
     "bonds": {
@@ -426,7 +426,7 @@
         "dividend_yield": 0.048,
         "ytd_return": -2.8855,
         "expense_ratio": null,
-        "three_year_return": -0.025920501
+        "three_year_return": -0.0268154
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
@@ -434,7 +434,7 @@
         "dividend_yield": 0.0414,
         "ytd_return": -0.37536,
         "expense_ratio": null,
-        "three_year_return": 0.027638199
+        "three_year_return": 0.027674101
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
@@ -442,7 +442,7 @@
         "dividend_yield": 0.0414,
         "ytd_return": -0.34926,
         "expense_ratio": null,
-        "three_year_return": 0.027033601
+        "three_year_return": 0.027082
       }
     }
   }
