@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:44:34.947802Z",
+  "generated_at": "2026-12-28T14:58:21.806686Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -66,6 +66,16 @@
     ],
     "ai_tech": [
       {
+        "title": "This invisible light could make indoor air safer",
+        "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+      },
+      {
+        "title": "What’s next in space for 2027",
+        "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+        "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+      },
+      {
         "title": "Tiny trackers are unlocking the lives of insects",
         "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "published": "Fri, 25 Dec 2026 10:00:00 +0000"
@@ -94,58 +104,48 @@
         "title": "The Download: Science’s existential AI crisis and the right to know",
         "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
         "published": "Wed, 23 Dec 2026 13:10:00 +0000"
-      },
-      {
-        "title": "This astrophysicist’s techniques could reveal the very first stars",
-        "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-        "published": "Wed, 23 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-        "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-        "published": "Tue, 22 Dec 2026 13:10:00 +0000"
       }
     ],
     "markets": [
       {
-        "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-        "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 18:29:00 GMT"
+        "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+        "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 14:45:00 GMT"
       },
       {
-        "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+        "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
         "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 17:00:00 GMT"
+        "published": "Mon, 28 Dec 2026 14:32:00 GMT"
       },
       {
-        "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-        "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 16:45:00 GMT"
+        "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+        "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 14:15:00 GMT"
       },
       {
-        "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-        "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 16:25:00 GMT"
+        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 13:45:00 GMT"
       },
       {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 15:30:00 GMT"
+        "title": "What student loan borrowers should be watching in 2027",
+        "link": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 13:30:00 GMT"
       },
       {
-        "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-        "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 15:25:00 GMT"
+        "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+        "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 12:16:00 GMT"
       },
       {
-        "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-        "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 14:15:00 GMT"
+        "title": "Google just pulled off a surprising AI comeback. Here’s how.",
+        "link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 12:00:00 GMT"
       },
       {
-        "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-        "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-        "published": "Sun, 27 Dec 2026 14:00:00 GMT"
+        "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
+        "link": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
+        "published": "Mon, 28 Dec 2026 10:02:00 GMT"
       }
     ],
     "crypto": [
@@ -158,9 +158,9 @@
     "big_tech": {
       "NVDA": {
         "name": "NVIDIA Corporation",
-        "price": 141.83,
-        "per": 15.234157,
-        "pbv": 12.798232,
+        "price": 139.11,
+        "per": 14.940924,
+        "pbv": 12.551887,
         "roe": 1.17364,
         "roa": 0.56036,
         "der": 14.517,
@@ -168,14 +168,14 @@
         "fcf": 77337624576,
         "revenue_growth": 1.032,
         "earnings_growth": 1.077,
-        "dividend_yield": 0.00705,
+        "dividend_yield": 0.00719,
         "valuation_flag": "fair relatif ke peer group"
       },
       "ORCL": {
         "name": "Oracle Corporation",
-        "price": 120.04,
-        "per": 20.484642,
-        "pbv": 4.9397144,
+        "price": 116.36,
+        "per": 19.856655,
+        "pbv": 4.78828,
         "roe": 0.31636,
         "roa": 0.062989995,
         "der": 229.895,
@@ -183,14 +183,14 @@
         "fcf": -53859749888,
         "revenue_growth": 0.376,
         "earnings_growth": -0.248,
-        "dividend_yield": 0.01666,
+        "dividend_yield": 0.01719,
         "valuation_flag": "fair relatif ke peer group"
       },
       "AAPL": {
         "name": "Apple Inc.",
-        "price": 345.67,
-        "per": 38.49332,
-        "pbv": 44.816547,
+        "price": 343.765,
+        "per": 38.281185,
+        "pbv": 44.56956,
         "roe": 1.42257,
         "roa": 0.25868,
         "der": 84.286,
@@ -198,14 +198,14 @@
         "fcf": 105658376192,
         "revenue_growth": 0.117,
         "earnings_growth": 0.141,
-        "dividend_yield": 0.00312,
+        "dividend_yield": 0.00314,
         "valuation_flag": "fair relatif ke peer group"
       },
       "TSLA": {
         "name": "Tesla, Inc.",
-        "price": 393.52,
-        "per": 432.43954,
-        "pbv": 17.42164,
+        "price": 379.9,
+        "per": 422.1111,
+        "pbv": 16.818665,
         "roe": 0.03844,
         "roa": 0.01512,
         "der": 18.295,
@@ -218,9 +218,9 @@
       },
       "AMZN": {
         "name": "Amazon.com, Inc.",
-        "price": 274.21,
-        "per": 22.16734,
-        "pbv": 4.8312984,
+        "price": 272.8,
+        "per": 22.053354,
+        "pbv": 4.8064556,
         "roe": 0.27416,
         "roa": 0.06618,
         "der": 49.681,
@@ -233,9 +233,9 @@
       },
       "MSFT": {
         "name": "Microsoft Corporation",
-        "price": 466.63,
-        "per": 24.354385,
-        "pbv": 7.3657875,
+        "price": 463.16,
+        "per": 24.173279,
+        "pbv": 7.311013,
         "roe": 0.34221,
         "roa": 0.14408,
         "der": 28.465,
@@ -243,14 +243,14 @@
         "fcf": 2994125056,
         "revenue_growth": 0.188,
         "earnings_growth": 0.323,
-        "dividend_yield": 0.0084,
+        "dividend_yield": 0.00846,
         "valuation_flag": "fair relatif ke peer group"
       },
       "GOOG": {
         "name": "Alphabet Inc.",
-        "price": 289.2,
-        "per": 15.101829,
-        "pbv": 5.3908963,
+        "price": 284.25,
+        "per": 14.835595,
+        "pbv": 5.2986245,
         "roe": 0.44286,
         "roa": 0.12743,
         "der": 22.187,
@@ -258,14 +258,14 @@
         "fcf": -1162499968,
         "revenue_growth": 0.247,
         "earnings_growth": -0.262,
-        "dividend_yield": 0.00304,
+        "dividend_yield": 0.0031,
         "valuation_flag": "fair relatif ke peer group"
       },
       "META": {
         "name": "Meta Platforms, Inc.",
-        "price": 736.89,
-        "per": 25.14125,
-        "pbv": 6.914805,
+        "price": 730.5,
+        "per": 24.923235,
+        "pbv": 6.854842,
         "roe": 0.32264,
         "roa": 0.14577,
         "der": 42.161,
@@ -273,14 +273,14 @@
         "fcf": 16848499712,
         "revenue_growth": 0.261,
         "earnings_growth": 2.648,
-        "dividend_yield": 0.00285,
+        "dividend_yield": 0.00287,
         "valuation_flag": "fair relatif ke peer group"
       },
       "PLTR": {
         "name": "Palantir Technologies Inc.",
-        "price": 208.16,
-        "per": 139.7047,
-        "pbv": 44.659946,
+        "price": 206.12,
+        "per": 135.60526,
+        "pbv": 44.22227,
         "roe": 0.40907001,
         "roa": 0.19313999,
         "der": 1.986,
@@ -293,9 +293,9 @@
       },
       "INTC": {
         "name": "Intel Corporation",
-        "price": 57.07,
+        "price": 56.4464,
         "per": null,
-        "pbv": 2.6371238,
+        "pbv": 2.6083083,
         "roe": -0.0962,
         "roa": 0.01783,
         "der": 38.108,
@@ -308,9 +308,9 @@
       },
       "ASML": {
         "name": "ASML Holding N.V. - New York Re",
-        "price": 1344.54,
-        "per": 33.084156,
-        "pbv": 1154.4879,
+        "price": 1372.47,
+        "per": 33.771408,
+        "pbv": 1178.47,
         "roe": 0.65636003,
         "roa": 0.18277,
         "der": 8.897,
@@ -318,14 +318,14 @@
         "fcf": 10374124544,
         "revenue_growth": 0.552,
         "earnings_growth": 1.359,
-        "dividend_yield": 0.00692,
+        "dividend_yield": 0.00678,
         "valuation_flag": "fair relatif ke peer group"
       },
       "TSM": {
         "name": "Taiwan Semiconductor Manufactur",
-        "price": 348.11,
-        "per": 22.560595,
-        "pbv": 66.86554,
+        "price": 343.09,
+        "per": 22.235256,
+        "pbv": 65.90129,
         "roe": 0.4186,
         "roa": 0.20581,
         "der": 15.188,
@@ -333,16 +333,16 @@
         "fcf": 1042594725888,
         "revenue_growth": 0.509,
         "earnings_growth": 0.687,
-        "dividend_yield": 0.01158,
+        "dividend_yield": 0.01175,
         "valuation_flag": "fair relatif ke peer group"
       }
     },
     "financials": {
       "BLK": {
         "name": "BlackRock, Inc.",
-        "price": 1142.03,
-        "per": 26.002506,
-        "pbv": 3.0373626,
+        "price": 1137.5,
+        "per": 25.899364,
+        "pbv": 3.0253143,
         "roe": 0.11607,
         "roa": 0.03847,
         "der": 22.11,
@@ -350,14 +350,14 @@
         "fcf": 8455499776,
         "revenue_growth": 0.191,
         "earnings_growth": 0.254,
-        "dividend_yield": 0.02007,
+        "dividend_yield": 0.02015,
         "valuation_flag": "data tidak cukup"
       },
       "BAC": {
         "name": "Bank of America Corporation",
-        "price": 47.45,
-        "per": 11.406251,
-        "pbv": 1.2087632,
+        "price": 47.135,
+        "per": 11.249403,
+        "pbv": 1.2007387,
         "roe": 0.1073,
         "roa": 0.00944,
         "der": null,
@@ -365,7 +365,7 @@
         "fcf": null,
         "revenue_growth": 0.034,
         "earnings_growth": -0.125,
-        "dividend_yield": 0.02698,
+        "dividend_yield": 0.02716,
         "valuation_flag": "data tidak cukup"
       }
     },
