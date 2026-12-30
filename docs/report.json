@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:58:04.486809Z",
+  "generated_at": "2026-12-30T13:17:40.194285Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -66,6 +66,21 @@
     ],
     "ai_tech": [
       {
+        "title": "Job titles of the future: Neural implant trainer",
+        "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+        "published": "Wed, 30 Dec 2026 10:00:00 +0000"
+      },
+      {
+        "title": "Here are the climate highs and lows of 2026",
+        "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+        "published": "Wed, 30 Dec 2026 10:00:00 +0000"
+      },
+      {
+        "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+        "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+        "published": "Wed, 30 Dec 2026 10:00:00 +0000"
+      },
+      {
         "title": "How will we know when we’ve found life beyond Earth?",
         "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
         "published": "Tue, 29 Dec 2026 10:00:00 +0000"
@@ -89,63 +104,48 @@
         "title": "Tiny trackers are unlocking the lives of insects",
         "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "published": "Fri, 25 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "AI is giving people an extreme case of future shock",
-        "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-        "published": "Thu, 24 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "The problem with crop-based jet fuel",
-        "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-        "published": "Wed, 23 Dec 2026 17:00:00 +0000"
-      },
-      {
-        "title": "See the data behind our investigation of deaths at the border",
-        "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-        "published": "Wed, 23 Dec 2026 17:00:00 +0000"
       }
     ],
     "markets": [
       {
-        "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-        "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 21:12:00 GMT"
-      },
-      {
-        "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-        "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 19:33:00 GMT"
-      },
-      {
-        "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-        "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 18:43:00 GMT"
-      },
-      {
-        "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-        "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 18:05:00 GMT"
-      },
-      {
-        "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-        "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 17:52:00 GMT"
+        "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+        "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+        "published": "Wed, 30 Dec 2026 12:30:00 GMT"
       },
       {
         "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
         "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 17:30:00 GMT"
+        "published": "Wed, 30 Dec 2026 12:15:00 GMT"
       },
       {
-        "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-        "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 17:26:00 GMT"
+        "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+        "link": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+        "published": "Wed, 30 Dec 2026 12:01:00 GMT"
       },
       {
-        "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-        "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-        "published": "Tue, 29 Dec 2026 17:04:00 GMT"
+        "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+        "link": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+        "published": "Wed, 30 Dec 2026 12:00:00 GMT"
+      },
+      {
+        "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+        "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+        "published": "Wed, 30 Dec 2026 11:47:00 GMT"
+      },
+      {
+        "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+        "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+        "published": "Wed, 30 Dec 2026 11:27:00 GMT"
+      },
+      {
+        "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+        "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+        "published": "Wed, 30 Dec 2026 11:15:00 GMT"
+      },
+      {
+        "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+        "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+        "published": "Wed, 30 Dec 2026 10:15:00 GMT"
       }
     ],
     "crypto": [
@@ -204,7 +204,7 @@
       "TSLA": {
         "name": "Tesla, Inc.",
         "price": 384.24,
-        "per": 422.24173,
+        "per": 426.93332,
         "pbv": 17.010801,
         "roe": 0.03844,
         "roa": 0.01512,
@@ -219,7 +219,7 @@
       "AMZN": {
         "name": "Amazon.com, Inc.",
         "price": 273.99,
-        "per": 22.149555,
+        "per": 22.131662,
         "pbv": 4.827422,
         "roe": 0.27416,
         "roa": 0.06618,
@@ -249,7 +249,7 @@
       "GOOG": {
         "name": "Alphabet Inc.",
         "price": 281.75,
-        "per": 14.712794,
+        "per": 14.705115,
         "pbv": 5.2520227,
         "roe": 0.44286,
         "roa": 0.12743,
@@ -279,7 +279,7 @@
       "PLTR": {
         "name": "Palantir Technologies Inc.",
         "price": 208.53,
-        "per": 146.85211,
+        "per": 137.1908,
         "pbv": 44.739326,
         "roe": 0.40907001,
         "roa": 0.19313999,
@@ -372,7 +372,7 @@
     "etf": {
       "QQQ": {
         "name": "Invesco QQQ Trust",
-        "price": 678.81,
+        "price": 674.7,
         "dividend_yield": 0.0047,
         "ytd_return": 7.60958,
         "expense_ratio": null,
@@ -380,7 +380,7 @@
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 738.6911,
+        "price": 736.1546,
         "dividend_yield": 0.010299999,
         "ytd_return": 8.32861,
         "expense_ratio": null,
@@ -388,7 +388,7 @@
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 679.17,
+        "price": 676.84,
         "dividend_yield": 0.011,
         "ytd_return": 8.37905,
         "expense_ratio": null,
@@ -396,7 +396,7 @@
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 364.02,
+        "price": 362.75,
         "dividend_yield": 0.0109,
         "ytd_return": 8.70917,
         "expense_ratio": null,
@@ -404,7 +404,7 @@
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": 57.1415,
+        "price": 57.1047,
         "dividend_yield": 0.080299996,
         "ytd_return": 6.14114,
         "expense_ratio": null,
@@ -412,7 +412,7 @@
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 55.5864,
+        "price": 55.4069,
         "dividend_yield": 0.1273,
         "ytd_return": 3.75682,
         "expense_ratio": null,
@@ -422,7 +422,7 @@
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 79.66819,
+        "price": 79.4171,
         "dividend_yield": 0.048,
         "ytd_return": -2.8855,
         "expense_ratio": null,
@@ -430,7 +430,7 @@
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 95.32016,
+        "price": 95.1943,
         "dividend_yield": 0.0414,
         "ytd_return": -0.37536,
         "expense_ratio": null,
@@ -438,7 +438,7 @@
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 70.71,
+        "price": 70.63,
         "dividend_yield": 0.0414,
         "ytd_return": -0.34926,
         "expense_ratio": null,
@@ -484,37 +484,37 @@
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "per": 422.24173
+        "per": 426.93332
       },
       {
         "ticker": "PLTR",
         "name": "Palantir Technologies Inc.",
-        "per": 146.85211
+        "per": 137.1908
       }
     ],
     "equity_ranking": [
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
-        "composite_score": 1.13,
+        "composite_score": 1.129,
         "components_used": 9
       },
       {
         "ticker": "PLTR",
         "name": "Palantir Technologies Inc.",
-        "composite_score": 0.574,
+        "composite_score": 0.585,
         "components_used": 8
       },
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufactur",
-        "composite_score": 0.374,
+        "composite_score": 0.373,
         "components_used": 9
       },
       {
         "ticker": "META",
         "name": "Meta Platforms, Inc.",
-        "composite_score": 0.199,
+        "composite_score": 0.198,
         "components_used": 9
       },
       {
@@ -526,13 +526,13 @@
       {
         "ticker": "MSFT",
         "name": "Microsoft Corporation",
-        "composite_score": 0.034,
+        "composite_score": 0.033,
         "components_used": 9
       },
       {
         "ticker": "GOOG",
         "name": "Alphabet Inc.",
-        "composite_score": -0.013,
+        "composite_score": -0.014,
         "components_used": 9
       },
       {
@@ -550,13 +550,13 @@
       {
         "ticker": "BAC",
         "name": "Bank of America Corporation",
-        "composite_score": -0.084,
+        "composite_score": -0.085,
         "components_used": 8
       },
       {
         "ticker": "AMZN",
         "name": "Amazon.com, Inc.",
-        "composite_score": -0.286,
+        "composite_score": -0.287,
         "components_used": 8
       },
       {
@@ -574,7 +574,7 @@
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "composite_score": -0.994,
+        "composite_score": -0.997,
         "components_used": 8
       }
     ],
@@ -618,6 +618,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiWqxe9vCdyEfc9JLR7cZ\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiXyWWRYKstSaqeNELu7D\"}"
   }
 }
