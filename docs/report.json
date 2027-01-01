@@ -1,9 +1,12 @@
 {
-  "generated_at": "2026-12-31T23:00:36.013885Z",
+  "generated_at": "2027-01-01T14:03:32.810968Z",
   "raw_economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
-      "error": "HTTP Error 500: Internal Server Error"
+      "date": "2026-11-01",
+      "value": 337.196,
+      "previous_value": 337.476,
+      "change_pct": -0.08
     },
     "PAYEMS": {
       "label": "Nonfarm Payrolls (Jobs Report)",
@@ -63,47 +66,35 @@
     ],
     "ai_tech": [
       {
-        "title": "How Copenhagen charts a path forward for clean shipping",
-        "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-        "published": "Thu, 31 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "Job titles of the future: Neural implant trainer",
-        "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-        "published": "Wed, 30 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "Here are the climate highs and lows of 2026",
-        "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-        "published": "Wed, 30 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-        "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
-        "published": "Wed, 30 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "How will we know when we’ve found life beyond Earth?",
-        "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-        "published": "Tue, 29 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "Four predictions for cybersecurity in 2027",
-        "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-        "published": "Tue, 29 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "This invisible light could make indoor air safer",
-        "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-        "published": "Mon, 28 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "What’s next in space for 2027",
-        "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-        "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+        "error": "not well-formed (invalid token): line 262, column 245"
       }
     ],
     "markets": [
+      {
+        "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+        "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+        "published": "Fri, 01 Jan 2027 13:15:00 GMT"
+      },
+      {
+        "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+        "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+        "published": "Fri, 01 Jan 2027 12:16:00 GMT"
+      },
+      {
+        "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "published": "Fri, 01 Jan 2027 12:15:00 GMT"
+      },
+      {
+        "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+        "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "published": "Fri, 01 Jan 2027 11:30:00 GMT"
+      },
+      {
+        "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+        "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 23:07:00 GMT"
+      },
       {
         "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
         "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
@@ -115,34 +106,9 @@
         "published": "Thu, 31 Dec 2026 20:35:00 GMT"
       },
       {
-        "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-        "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 20:00:00 GMT"
-      },
-      {
         "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
         "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
         "published": "Thu, 31 Dec 2026 19:21:00 GMT"
-      },
-      {
-        "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-        "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 18:43:00 GMT"
-      },
-      {
-        "title": "How the stock market has been transformed heading into 2027",
-        "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 18:16:00 GMT"
-      },
-      {
-        "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-        "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 18:15:00 GMT"
-      },
-      {
-        "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-        "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 18:01:00 GMT"
       }
     ],
     "crypto": [
@@ -369,7 +335,7 @@
     "etf": {
       "QQQ": {
         "name": "Invesco QQQ Trust",
-        "price": 669.82,
+        "price": 662.77,
         "dividend_yield": 0.0047,
         "ytd_return": 7.60958,
         "expense_ratio": null,
@@ -377,7 +343,7 @@
       },
       "SPY": {
         "name": "State Street SPDR S&P 500 ETF Trust",
-        "price": 729.9848,
+        "price": 723.4977,
         "dividend_yield": 0.010299999,
         "ytd_return": 8.32861,
         "expense_ratio": null,
@@ -385,7 +351,7 @@
       },
       "VOO": {
         "name": "Vanguard S&P 500 ETF",
-        "price": 671.17,
+        "price": 665.2,
         "dividend_yield": 0.011,
         "ytd_return": 8.37905,
         "expense_ratio": null,
@@ -393,7 +359,7 @@
       },
       "VTI": {
         "name": "Vanguard Morningstar Total Stock Market ETF",
-        "price": 359.69,
+        "price": 356.48,
         "dividend_yield": 0.0109,
         "ytd_return": 8.70917,
         "expense_ratio": null,
@@ -401,7 +367,7 @@
       },
       "JEPI": {
         "name": "JPMorgan Equity Premium Income ETF",
-        "price": 56.7192,
+        "price": 55.873,
         "dividend_yield": 0.080299996,
         "ytd_return": 6.14114,
         "expense_ratio": null,
@@ -409,7 +375,7 @@
       },
       "JEPQ": {
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-        "price": 55.1379,
+        "price": 54.0019,
         "dividend_yield": 0.1273,
         "ytd_return": 3.75682,
         "expense_ratio": null,
@@ -419,7 +385,7 @@
     "bonds": {
       "TLT": {
         "name": "iShares 20+ Year Treasury Bond ETF",
-        "price": 79.15717,
+        "price": 77.82298,
         "dividend_yield": 0.048,
         "ytd_return": -2.8855,
         "expense_ratio": null,
@@ -427,7 +393,7 @@
       },
       "AGG": {
         "name": "iShares Core U.S. Aggregate Bond ETF",
-        "price": 95.18243,
+        "price": 94.43079,
         "dividend_yield": 0.0414,
         "ytd_return": -0.37536,
         "expense_ratio": null,
@@ -435,7 +401,7 @@
       },
       "BND": {
         "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-        "price": 70.62,
+        "price": 70.06,
         "dividend_yield": 0.0414,
         "ytd_return": -0.34926,
         "expense_ratio": null,
@@ -615,6 +581,6 @@
     ]
   },
   "analysis": {
-    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiadmeDCdsiLZwGKPxyoZ\"}"
+    "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CibpdFH84jVadM1vaaQXg\"}"
   }
 }
