@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:04:14.064082Z",
+  "generated_at": "2027-01-02T12:43:49.917547Z",
   "economic_data": {
     "CPIAUCSL": {
       "label": "CPI (Inflasi Konsumen)",
@@ -71,9 +71,19 @@
     ],
     "markets": [
       {
+        "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+        "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+        "published": "Sat, 02 Jan 2027 12:15:00 GMT"
+      },
+      {
         "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
         "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-        "published": "Fri, 01 Jan 2027 20:30:00 GMT"
+        "published": "Sat, 02 Jan 2027 11:15:00 GMT"
+      },
+      {
+        "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+        "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+        "published": "Sat, 02 Jan 2027 02:26:00 GMT"
       },
       {
         "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
@@ -99,16 +109,6 @@
         "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
         "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
         "published": "Fri, 01 Jan 2027 17:15:00 GMT"
-      },
-      {
-        "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "published": "Fri, 01 Jan 2027 17:00:00 GMT"
-      },
-      {
-        "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-        "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-        "published": "Fri, 01 Jan 2027 16:01:00 GMT"
       }
     ],
     "crypto": [
@@ -167,7 +167,7 @@
       "TSLA": {
         "name": "Tesla, Inc.",
         "price": 389.99,
-        "per": 433.32224,
+        "per": 428.56042,
         "pbv": 17.265362,
         "roe": 0.03844,
         "roa": 0.01512,
@@ -182,7 +182,7 @@
       "AMZN": {
         "name": "Amazon.com, Inc.",
         "price": 270.02,
-        "per": 21.810984,
+        "per": 21.828617,
         "pbv": 4.7574744,
         "roe": 0.27416,
         "roa": 0.06618,
@@ -212,7 +212,7 @@
       "GOOG": {
         "name": "Alphabet Inc.",
         "price": 277.68,
-        "per": 14.492693,
+        "per": 14.500261,
         "pbv": 5.1761546,
         "roe": 0.44286,
         "roa": 0.12743,
@@ -242,7 +242,7 @@
       "PLTR": {
         "name": "Palantir Technologies Inc.",
         "price": 210.54,
-        "per": 138.51315,
+        "per": 145.2,
         "pbv": 45.170567,
         "roe": 0.40907001,
         "roa": 0.19313999,
